@@ -3095,6 +3095,49 @@
       ],
       "note": "8 new recapture invoice(s); 0 already in ledger",
       "entry_hash": "fd5016866fc17afb67f25f6d39f1a3511fdcb98d6ca8165fd246a40959fb3f75"
+    },
+    {
+      "id": "652c9427-6697-49ed-8d0a-296d2ed2be91",
+      "timestamp": "2026-11-30T21:50:13",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "JW",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "company": "OnePlace",
+        "payment_date": "2026-11-02",
+        "applies_to": "",
+        "invoice_date": "2026-11-02",
+        "start_invoice_no": 46709,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "Pass Thru Billing_October 2026.xlsx",
+        "sha256": "098d4049b46a4fe3aa3b3f14659cc204c332395fe6e2647964dc3d9c8e18c600",
+        "size_bytes": 31812
+      },
+      "outputs": [
+        {
+          "name": "flex_payments",
+          "sha256": "569237ffde7d5c4e2ad72e01b3378d23d3eb51ddf836118d364db5d81b299a0b",
+          "row_count": 29,
+          "total": 26461.31
+        },
+        {
+          "name": "scan_invoices",
+          "sha256": "bc722e774ac718e8aa6734ccb88a32f38cf2fbf62a9851df3ac073ff3d35da1b",
+          "row_count": 15,
+          "total": null
+        },
+        {
+          "name": "scan_payments",
+          "sha256": "f80fe48dfcb04e3eabfb2b2561dcc08c6ee52bc94a5f0d384ab16078b22a1e31",
+          "row_count": 15,
+          "total": 5705.0
+        }
+      ],
+      "note": "44 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "37b3f2ce6979323d067ee5646f4fb460e9df7f1eaac1cd9be84aab9acb4a8598"
     }
   ]
 }
