@@ -3138,6 +3138,49 @@
       ],
       "note": "44 new payment(s) recorded; 0 already in ledger",
       "entry_hash": "37b3f2ce6979323d067ee5646f4fb460e9df7f1eaac1cd9be84aab9acb4a8598"
+    },
+    {
+      "id": "3db54fc2-8692-406f-b331-639d2111cb1f",
+      "timestamp": "2026-11-30T23:17:33",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "JW",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "company": "NewLane",
+        "payment_date": "2026-11-30",
+        "applies_to": "2026-10",
+        "invoice_date": "2026-11-30",
+        "start_invoice_no": 50000,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "Copy of Consumable_2026-11-03_080001.xlsx",
+        "sha256": "b3157008e8b9d24464fed458ac13e2c367f48720f23335025e2d3b2eb9a46ae9",
+        "size_bytes": 11459
+      },
+      "outputs": [
+        {
+          "name": "flex_payments",
+          "sha256": "94f3b4941c20e2a71e9d50cda91e8e5a8e5c42a6541acd7ee23f5ec7491ab2e6",
+          "row_count": 1,
+          "total": 799.05
+        },
+        {
+          "name": "scan_invoices",
+          "sha256": "dd9036bcb0b5c6a7b90955fef039cd68514c5a912961cb606bd19dc7b12e13d6",
+          "row_count": 24,
+          "total": null
+        },
+        {
+          "name": "scan_payments",
+          "sha256": "c6f24bdf4fcc343878c71ab1e27ac00b7fd9394c6241ea0e4e9f7cd870e3dfcd",
+          "row_count": 24,
+          "total": 17510.0
+        }
+      ],
+      "note": "25 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "468503aac29b7e278948dcf5edf7df18c15e8542c06637405161030e52b2d34f"
     }
   ]
 }
