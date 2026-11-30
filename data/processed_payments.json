@@ -447,6 +447,14 @@
       "uploaded_at": "2026-11-30T21:50:11",
       "row_count": 44,
       "note": "Stage 1 / OnePlace / pay_date=2026-11-02"
+    },
+    {
+      "sha256": "b3157008e8b9d24464fed458ac13e2c367f48720f23335025e2d3b2eb9a46ae9",
+      "filename": "Copy of Consumable_2026-11-03_080001.xlsx",
+      "company": "NewLane",
+      "uploaded_at": "2026-11-30T23:17:31",
+      "row_count": 25,
+      "note": "Stage 1 / NewLane / pay_date=2026-11-30"
     }
   ],
   "payments": [
@@ -15904,6 +15912,281 @@
       "payment_date": "2026-11-02",
       "amount": 395.0,
       "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "3bd474a2c48fe2d78ad766dfce65a4dc65557068ce4417b40df547864c09fb3d",
+      "company": "NewLane",
+      "kind": "flex",
+      "contract": "APP0000107553",
+      "qb_customer": "Pine Tree Veterinary Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 799.05,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "4ca95a2a39e0a1da94e3c5a8164cfc211c8f66965bb7a991950b933cf8560c8f",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000037956",
+      "qb_customer": "Airport Pet Clinic",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 360.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "76fdee77a15d407cf5df8410408e4e8d535241584b31c533b8b93ee503a439cd",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000091531",
+      "qb_customer": "Pinnacle Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 400.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "2de6d039ba308a8277b7524983ca1a44e88e16cbd4271ed425372259711d8951",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000114265",
+      "qb_customer": "Bay Street Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 1015.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "e28848f976ddea7935c0c93a7c63cc9e3b670dcbf46a382357d704abfc6009ac",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000116330",
+      "qb_customer": "Advanced Veterinary Medical Center El Sobrante",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 300.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "032884c293a983a5f9832f0cfbea0957f8522eefa470c9df8356f8158acbaf55",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000128901",
+      "qb_customer": "Bird Rock Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 1600.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "701607af84b12ec5e60188b121245e36fd5465230840a538445f0c2880c9e9c0",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000129285",
+      "qb_customer": "Flamingo Pet Clinic",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "9fc0ca840f7e97cc0f47310e3ccc75108991275a988df10fa592ed0592f33b5d",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000131543",
+      "qb_customer": "Burr Ridge Veterinary Clinic",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "b356bbe1247556428af5c678d4c67132a1b998bb7c85c2f55f21aef1d4a86419",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000132022",
+      "qb_customer": "Advanced Veterinary Care of Greenwood Village",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 1600.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "9cd7ccb9f8b1d13bf5986c1840836b82822149a0aafe18a5ee59810311072af7",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000037938",
+      "qb_customer": "Erickson Veterinary Hospital Inc.",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 360.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "6e37462ea1c26404cf22b317cf38beab5cebded2ce996ff3a4a82ee25d1dbdad",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000130943",
+      "qb_customer": "Animal Medical Center of Indianapolis",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "3843d5374928d7cdc084e10797e1b8c8f8de59159e34d24c363d955c1c7fd120",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000137046",
+      "qb_customer": "Desert Hills Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 400.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "b6c11b928aa3213d8e36c1eaee0bac7afd7e5af69216a9a74c662db1d18a4163",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000068074",
+      "qb_customer": "Berkeley Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 400.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "55b1e48ddf2a077e0e04003ae9d52b3ff3cfae2e9009bcb8215303c4c9eb602a",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000115082",
+      "qb_customer": "Johnson City Veterinary",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 460.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "366d7549813ae6d77d5c7c411d61421ef79d39210faaf45b7bae6b5bb0588cc6",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000137855",
+      "qb_customer": "Blue Ridge Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 370.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "8c42f6531a503207ae935c0d419a3e197ce34a5117e5d56c0c8bd2709b2634cf",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000131085",
+      "qb_customer": "Petsadena Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 1600.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "235aeab1426fbee49870a9cf5d962d3143254e41ca7c83324be8f1ecebf0fe1b",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000133352",
+      "qb_customer": "Rancho Veterinary and Grooming",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "14352c074ee0826aaffe00592c77006ad21ca178d0d46fe9cf9d0396a831801e",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000131065",
+      "qb_customer": "Sunnyside Veterinary Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "fb4ac77fce3448c90efa21efb19a35ad00571af669f39f047147746c138574a4",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000137975",
+      "qb_customer": "Saint Francis Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 1345.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "d9b47be97fc6cd06cfe2c6b9121214dde94a66a182188fa7a49f12ddef358a37",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000131105",
+      "qb_customer": "Singing Hills Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "e7a785c8466ceb89bcc17cdfab8c7e2b1d3fadca8cc8573fb2940f603b4e42d0",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000035269",
+      "qb_customer": "Abbey Veterinary Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 180.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "5dae27ae4db46413aaa764640be8ec6da4fab7e4b0d236140d3fbe720ec4f827",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000130653",
+      "qb_customer": "Alona Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "8c1c01fc042f865f7323b127e096813f2a50f52e695d1f530f3229264f77b5e9",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000130209",
+      "qb_customer": "Sunset Cliffs Animal Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 800.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "c732ea632d54cbe3ebada5f6cff4a424d401c94fe3fc0d1b7f41c3bfcfbe1f85",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000035665",
+      "qb_customer": "Points East Veterinary Specialty Hospital",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 360.0,
+      "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "8b67b1a4021bda9308ad65cdba133787d2b62fb2d5528fe8b2ebfce1825c43c4",
+      "company": "NewLane",
+      "kind": "scan",
+      "contract": "APP0000037908",
+      "qb_customer": "Family Pet Hospital - Stockton",
+      "payment_date": "2026-11-30",
+      "applies_to": "2026-10",
+      "amount": 360.0,
+      "recorded_at": "2026-11-30T23:17:31"
     }
   ]
 }
