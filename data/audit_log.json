@@ -3181,6 +3181,43 @@
       ],
       "note": "25 new payment(s) recorded; 0 already in ledger",
       "entry_hash": "468503aac29b7e278948dcf5edf7df18c15e8542c06637405161030e52b2d34f"
+    },
+    {
+      "id": "4f884bfa-4264-4d7d-a599-303cefccaada",
+      "timestamp": "2026-11-30T23:37:31",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "JW",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "company": "FPLeasing",
+        "payment_date": "2026-11-11",
+        "applies_to": "",
+        "invoice_date": "2026-11-11",
+        "start_invoice_no": 46748,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "Pass Thru Report October 2026 - Oncura.xlsx",
+        "sha256": "c2e757f961221b635834be6ab7c13f1d4b18b45ee5a069a5e8262172527ec81a",
+        "size_bytes": 14093
+      },
+      "outputs": [
+        {
+          "name": "scan_invoices",
+          "sha256": "86c83c18caf1190ff23227adeece666da27d2bbae806762da82515c246add50c",
+          "row_count": 3,
+          "total": null
+        },
+        {
+          "name": "scan_payments",
+          "sha256": "e24c1394b1f57cfab846438229f0ef58c03b44d5b05d490424f16bcc314f335a",
+          "row_count": 3,
+          "total": 2233.75
+        }
+      ],
+      "note": "3 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "3817cde4810e53d2dfcfdef4fdb8f85c911c8ec37f8dd9931da054e73582b4c9"
     }
   ]
 }
