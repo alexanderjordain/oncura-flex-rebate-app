@@ -455,6 +455,14 @@
       "uploaded_at": "2026-11-30T23:17:31",
       "row_count": 25,
       "note": "Stage 1 / NewLane / pay_date=2026-11-30"
+    },
+    {
+      "sha256": "c2e757f961221b635834be6ab7c13f1d4b18b45ee5a069a5e8262172527ec81a",
+      "filename": "Pass Thru Report October 2026 - Oncura.xlsx",
+      "company": "FPLeasing",
+      "uploaded_at": "2026-11-30T23:37:29",
+      "row_count": 3,
+      "note": "Stage 1 / FPLeasing / pay_date=2026-11-11"
     }
   ],
   "payments": [
@@ -16187,6 +16195,36 @@
       "applies_to": "2026-10",
       "amount": 360.0,
       "recorded_at": "2026-11-30T23:17:31"
+    },
+    {
+      "fingerprint": "d0d1589db5f77b98f08454c1d5d708158811018a5f197035a99770b2e31f0597",
+      "company": "FPLeasing",
+      "kind": "scan",
+      "contract": "42901",
+      "qb_customer": "TVC - Ark of Socorro Veterinary Clinic",
+      "payment_date": "2026-11-11",
+      "amount": 811.25,
+      "recorded_at": "2026-11-30T23:37:29"
+    },
+    {
+      "fingerprint": "bfab31d3a27db7534c1b46a7bd4a84551bb96b69b3db69687e2820dde6f856b4",
+      "company": "FPLeasing",
+      "kind": "scan",
+      "contract": "43234",
+      "qb_customer": "Ark Veterinary Care",
+      "payment_date": "2026-11-11",
+      "amount": 611.25,
+      "recorded_at": "2026-11-30T23:37:29"
+    },
+    {
+      "fingerprint": "79d9eac9afdd22e2a6325b7265099048c4aee2ad9087a3dd61f09897dac1425e",
+      "company": "FPLeasing",
+      "kind": "scan",
+      "contract": "43612",
+      "qb_customer": "Minnesota Veterinary Hospital",
+      "payment_date": "2026-11-11",
+      "amount": 811.25,
+      "recorded_at": "2026-11-30T23:37:29"
     }
   ]
 }
