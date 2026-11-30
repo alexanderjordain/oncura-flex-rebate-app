@@ -439,6 +439,14 @@
       "uploaded_at": "2026-11-05T15:41:47",
       "row_count": 3,
       "note": "Stage 1 / FPLeasing / pay_date=2026-10-09"
+    },
+    {
+      "sha256": "098d4049b46a4fe3aa3b3f14659cc204c332395fe6e2647964dc3d9c8e18c600",
+      "filename": "Pass Thru Billing_October 2026.xlsx",
+      "company": "OnePlace",
+      "uploaded_at": "2026-11-30T21:50:11",
+      "row_count": 44,
+      "note": "Stage 1 / OnePlace / pay_date=2026-11-02"
     }
   ],
   "payments": [
@@ -15456,6 +15464,446 @@
       "payment_date": "10/31/2026",
       "amount": 1723.0,
       "recorded_at": "2026-11-05T18:12:10"
+    },
+    {
+      "fingerprint": "9ef2fab4fdf2cdfa4091aa898141ac0cde9134dce722617675622da139d4b87e",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010151336",
+      "qb_customer": "Waldorf Emergency Care",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "d0ad4f8fcfe83e34a0152368911b5b324794eb599027606829f3068e578c1c12",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010159710",
+      "qb_customer": "TVC-Driftwood Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 933.15,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "e080b20ff8075dfb7047a2720098d64c158d7c7ba594d849ee059b6515dd8da1",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010163214",
+      "qb_customer": "Marin City Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 895.92,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "e69108fe76b5f81f67a9bbad3391858644f347778267d61e30056328325dbd63",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010147515",
+      "qb_customer": "Abell Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "79b6046290150eb0f256a4e63584ba71fdabd980956ab5b4e66b83c2b719674e",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010149759",
+      "qb_customer": "VETFORPET Wellness & Emergency Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "ac20ee2cbd4e60229ce96cc95e96e7dfab7cc79cc191503d740a0efd02161ddf",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010149791",
+      "qb_customer": "Desert Ark Veterinary Hospital AAHA - Avondale",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "7eb71553a3928f9836714df1006da1dac18d7afd5c77b80d4a834a85a5fd418d",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010150418",
+      "qb_customer": "Reata Veterinary Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "89042e386a0a4dff32922d8d184c4122d802beca19ce94ede8c27b0136e47bcb",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010150489",
+      "qb_customer": "TVC - Kindness Small Animal Hospital - TX",
+      "payment_date": "2026-11-02",
+      "amount": 901.81,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "dd55582579aa0f1b07536a0fc8dd6a1a6104a48d665d20a4a4db2a85b669f915",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010151349",
+      "qb_customer": "West Hollywood Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "e9949855e66e2ba33b3e5db02566f508cad5b5eba091d1c9c88b71cb68d2e8d4",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010151378",
+      "qb_customer": "Chenango Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "04d032738fe8dcf5ad23478c8b8e835a80f1aeebd429ad08c34d397175b46b0f",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010151569",
+      "qb_customer": "TLC Pet Hospital NM",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "64a062b14b349c4e89c2ee918d147092b17eede6bcd4606cdd3810e504addb46",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010152681",
+      "qb_customer": "The Scaredy Cat Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "b38fad5820cbaecd53ab731803599eca6aad315352a01d71ba84d0c851110004",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010153855",
+      "qb_customer": "Trinity Pet Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "3415d5bb9bb69c028c1d572f2dcd987e045fab02d2d37f3a31a5e6dddba88a4c",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010157958",
+      "qb_customer": "South Bay Veterinary Group - Charles St",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "6ad18fe68683549c82e47140d93cdce37119f02467af3a46d1d2c94579dfd7a8",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010159231",
+      "qb_customer": "TVC-Luv N Care Animal Hospital - Longwood",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "fc6920aa9727201483d1d8a463052e7a26cd8018e77a4a3647530dd7fddb169b",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010159244",
+      "qb_customer": "Luv-N-Care Animal Hospital of Windermere",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "23069ae4ee6f4ccffc6a28cbe6f1634f95222bcc11b3059b68171539adef60a1",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010159406",
+      "qb_customer": "Miller Mobile Veterinary Services & Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "f17b8df465cc564ec1f0374c35042da11acfa031401253d86eaf5d01164c9074",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010159671",
+      "qb_customer": "On Point Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 917.71,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "679dba0227bbb96e02a44a370fe2f3fa3526a1036fa300714b89b97b30c64dde",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010162493",
+      "qb_customer": "Sycamore Veterinary Services",
+      "payment_date": "2026-11-02",
+      "amount": 910.55,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "6fa0bb83e407b0691da9cfa0d0e5db6d30e51724cd721fe7b32de4a0af8c0027",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010163557",
+      "qb_customer": "Berkeley Veterinary Clinic",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "30b8948173c03bde0728c4a94d436eb15e065acdf44bddf7ab60a175e47f9be2",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010164909",
+      "qb_customer": "Animal Care Experts",
+      "payment_date": "2026-11-02",
+      "amount": 887.56,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "38ac6c7bd3ddeac9a4413c9eb206a77e255418ced0019e344bbc1e48b2ccee63",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010169768",
+      "qb_customer": "Bridges Professional Park Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "01450dd867f429e33fde3aa4ec5038a4f81208b91a5ab50c63b2c1f44680133b",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010170294",
+      "qb_customer": "Encanto Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "755583a48bcd4fa2ab2c8be979387518ea9f657883e87828dd8261bcca06d75e",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010171099",
+      "qb_customer": "Silicon Valley Pet Clinic",
+      "payment_date": "2026-11-02",
+      "amount": 895.92,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "cec1c9477c9ea824e11fa08ad753fb6be77733e475b70a5256eb5136912be61a",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010172166",
+      "qb_customer": "Lake Road Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "20a11733f84181b6968acd114d7295e69aa01094ad7c6f309f02bef39ce62a82",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010172988",
+      "qb_customer": "Baseline Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "8b2c5a09a978013d9ad585539dd54553acb6a2dedaf0e0c3daede985bcf14227",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010173246",
+      "qb_customer": "Animal Medical Center of Redlands",
+      "payment_date": "2026-11-02",
+      "amount": 895.92,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "8843ed88f63fa6d9fa31cace4d69ded73e8740705012d6ca350bdcfb4344b380",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010175668",
+      "qb_customer": "Animal Health Center of Santa Clara",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "bec463f5700084f31e8275614ff62da0c7dec898eed843f4383a68c0e7ee43f2",
+      "company": "OnePlace",
+      "kind": "flex",
+      "contract": "040010179004",
+      "qb_customer": "Best Friends Pet Hospital - CA",
+      "payment_date": "2026-11-02",
+      "amount": 910.69,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "4b86cc1ba94f09d1e1403f114b605a58a9540f7bb9696fbc8780d4e8063d8177",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000016457",
+      "qb_customer": "Ashland Terrace Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 295.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "2042fa52a9a53e6d4a86c2a43590bf3d3e4c67320687fbc27f94b201c3e25408",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000016511",
+      "qb_customer": "Clover Basin Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 355.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "aa82449572eb731f09321a728f47f927e71fc52ab0b02453af7943bb549516e0",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000016728",
+      "qb_customer": "Riverstone Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 355.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "df5b93739cb704fca9d7aa59b31d2f37b510a6a37c3d1005536c0e0788555a5e",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000016731",
+      "qb_customer": "Baytown Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 355.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "8973a8f56aabf3aa7ff70354afd8b2eb7edc300cc7e55f15f2edf546fbad4eb7",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000017351",
+      "qb_customer": "River Road Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 355.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "9b0d1ef577e640bb079472db1306f5cb15a5dd7765ee15d7cc3ca306dd8e4c86",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000018761",
+      "qb_customer": "Oak Tree Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 355.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "ead6470fc288baa4c0fb27b86712508105df4e96db7dd930c26031ba0dc69f5d",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000020140",
+      "qb_customer": "Wheaton Way Veterinary Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 395.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "448d813dfa49f7b994cf0b1c9221fd7715e6d5e929bad59079d7be78b08697a2",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000020405",
+      "qb_customer": "Risius Family Veterinary Services",
+      "payment_date": "2026-11-02",
+      "amount": 395.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "452fe67bf1a2eacfab9611e421b4f9af0f41bfc00196acb1e131d42469c47207",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "040010127920",
+      "qb_customer": "Easthaven Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 595.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "7fe06d119c5c7f2b4de414c0f0fd0ced10e177bbce7dce86d762174a0da7fe6f",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000016590",
+      "qb_customer": "Deepwoods Veterinary Services",
+      "payment_date": "2026-11-02",
+      "amount": 175.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "47923d4aaaf6e1864946619f6b6b2bb16c8b728aa0a6810b7532570bd323ce51",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000016798",
+      "qb_customer": "Round Top Animal Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 535.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "e6885b6947cda15a9f456ec3dccb7333b54e9526d47bbd6e205dd3715b12c2b5",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000017185",
+      "qb_customer": "TVC - Altmeyer Veterinary Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 355.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "538c7143ab1147546a007ddf326d95f360ff320003f3b9ae735d49b1f04d133d",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000018552",
+      "qb_customer": "Daly City Pet Hospital, Inc. dba City Pet Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 395.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "d886632c64d1f2b03fa8ca3209fb12e7217a9b7faa00c1925a79c7c1e1b0c41a",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000020507",
+      "qb_customer": "Vista Veterinary Hospital",
+      "payment_date": "2026-11-02",
+      "amount": 395.0,
+      "recorded_at": "2026-11-30T21:50:11"
+    },
+    {
+      "fingerprint": "1e4cafd50ec1661847add06bdfd70ef97777087b844090195251d658f7073f9a",
+      "company": "OnePlace",
+      "kind": "scan",
+      "contract": "000000020698",
+      "qb_customer": "Whole Health Veterinary Care",
+      "payment_date": "2026-11-02",
+      "amount": 395.0,
+      "recorded_at": "2026-11-30T21:50:11"
     }
   ]
 }
