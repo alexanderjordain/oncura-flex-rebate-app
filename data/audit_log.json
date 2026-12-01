@@ -3402,6 +3402,29 @@
       ],
       "note": "17 new recapture invoice(s); 0 already in ledger",
       "entry_hash": "f870f70c9af0548911616ab9e3035d152ba3f7e4665fdde93f6b7b1ff58fafbd"
+    },
+    {
+      "id": "d08256ab-373d-4529-b23b-e278dabba905",
+      "timestamp": "2026-12-01T20:47:39",
+      "cycle_type": "stage3_overage",
+      "approver": "AJ",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "route": "direct_bill",
+        "clinic_count": 16
+      },
+      "source_file": null,
+      "outputs": [
+        {
+          "name": "overage_direct_invoices",
+          "sha256": "6e8d4ab6d0dd301820cc2e83403506dcb892063605b4eeadb832a3eb069a09c5",
+          "row_count": 16,
+          "total": 33212.0
+        }
+      ],
+      "note": "Direct-bill overages billed for November 2000",
+      "entry_hash": "16706fde68db554ddbcdfa31533802725d5c27e86c36dff321a5ca5284c876b3"
     }
   ]
 }
