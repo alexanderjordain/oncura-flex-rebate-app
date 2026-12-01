@@ -525,6 +525,27 @@
       "created_by": "AJ",
       "updated_at": "2026-12-01T20:47:41+00:00",
       "updated_by": "AJ"
+    },
+    "f1732586-be70-45e0-82a0-8c194926895c": {
+      "id": "f1732586-be70-45e0-82a0-8c194926895c",
+      "clinic": "Animal Medical Center of Redlands",
+      "qb_customer": "Animal Medical Center of Redlands",
+      "billing_month": "2026-11",
+      "quarter_covered": "Q4 2026",
+      "route": "direct",
+      "gross_overage": 2237.0,
+      "credit_applied": 0.0,
+      "net_amount": 2237.0,
+      "date_billed": "2026-12-01",
+      "invoice_no": "",
+      "paid_at": null,
+      "paid_amount": null,
+      "paid_note": "",
+      "notes": "",
+      "created_at": "2026-12-01T20:47:43+00:00",
+      "created_by": "AJ",
+      "updated_at": "2026-12-01T20:47:43+00:00",
+      "updated_by": "AJ"
     }
   }
 }
