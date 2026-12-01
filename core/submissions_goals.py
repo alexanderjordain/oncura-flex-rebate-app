@@ -363,3 +363,39 @@ def render_email(as_of: dt.date, actuals: dict) -> tuple[str, str, str]:
         f"({_rate(mr['Cardiac'][1], done)}/day vs {_rate(mr['Cardiac'][4], total)}/day goal)."
     )
     return SUBJECT, plain, html
+
+
+def render_monthly(as_of: dt.date, actuals: dict) -> tuple[str, str, str]:
+    """(subject, plain, html) for the month-end recap of the month containing ``as_of``
+    (pass the last day of that month, so the whole month is complete). Sent on the first
+    business day of the FOLLOWING month when that day is not a Monday - the weekly report
+    already covers Monday month-starts. Subject: "<Month> Submission Goals"."""
+    data = compute(as_of, actuals)
+    month_name = as_of.strftime("%B")
+    msub = f"Full month - all {data['total']} working days"
+    ysub = f"January through {month_name}"
+    subject = f"{month_name} Submission Goals"
+    html = (
+        f"<div style='{_FONT};font-size:14px;color:#1f2733'>"
+        "<p>Hello all,</p>"
+        f"<p>Here's how we finished the month on abdominal and cardiac submissions, with data "
+        f"through the month of {month_name}.</p>"
+        f"{_table(month_name, msub, 'Full-Month Goal', data['month_rows'], data['done'], data['total'])}"
+        f"{_table(f'{as_of.year} Year to Date', ysub, 'Full-Year Goal', data['ytd_rows'], data['ydone'], data['ytotal'])}"
+        '<p style="font-family:Calibri,Arial,sans-serif;font-size:11px;color:#6b7580;'
+        'margin:18px 0 0;line-height:1.5">'
+        "Goal to Date is the goal pace through the period: the month or year goal spread evenly across "
+        "the period's working days. Actual / Day is the average submissions per working day; Goal / Day "
+        "is the steady daily pace the full goal requires. Working days exclude weekends and company "
+        "holidays.</p>"
+        "</div>"
+    )
+    mr = {r[0]: r for r in data["month_rows"]}
+    plain = (
+        "Hello all,\n\n"
+        f"Abdominal and cardiac submissions for the month of {month_name} "
+        "(formatted tables in the HTML version of this email).\n\n"
+        f"{month_name}: abdominal {mr['Abdominal'][1]:,} of {mr['Abdominal'][4]:,} goal; "
+        f"cardiac {mr['Cardiac'][1]:,} of {mr['Cardiac'][4]:,} goal."
+    )
+    return subject, plain, html
