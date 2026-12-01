@@ -471,6 +471,14 @@
       "uploaded_at": "2026-12-01T19:48:00",
       "row_count": 29,
       "note": "Stage 1 / GreatAmerica / pay_date=2026-11-03"
+    },
+    {
+      "sha256": "bf1cef066a7521e342c811ee84ea43b38b9a50cc1260b2a8daed07898664ae72",
+      "filename": "Remittance Detail Downloadable (42).csv",
+      "company": "GreatAmerica",
+      "uploaded_at": "2026-12-01T19:49:06",
+      "row_count": 2,
+      "note": "Stage 1 / GreatAmerica / pay_date=2026-11-10"
     }
   ],
   "payments": [
@@ -16523,6 +16531,26 @@
       "payment_date": "2026-11-03",
       "amount": 920.8,
       "recorded_at": "2026-12-01T19:48:00"
+    },
+    {
+      "fingerprint": "0d0446da951e27a70376d98e5f37b810bde2fea43b0a5ce07a3edda6146b34d7",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "022-2013338-000",
+      "qb_customer": "Liberty Veterinary Hospital",
+      "payment_date": "2026-11-10",
+      "amount": 896.98,
+      "recorded_at": "2026-12-01T19:49:06"
+    },
+    {
+      "fingerprint": "e7fbd491664a10d016d24c9b429f864d510888d4d94e9e4fb968bbecd46b2765",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43252899",
+      "qb_customer": "Goodfriends Veterinary Clinic",
+      "payment_date": "2026-11-10",
+      "amount": 935.08,
+      "recorded_at": "2026-12-01T19:49:06"
     }
   ]
 }
