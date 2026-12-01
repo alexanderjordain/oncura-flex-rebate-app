@@ -567,6 +567,27 @@
       "created_by": "AJ",
       "updated_at": "2026-12-01T20:47:45+00:00",
       "updated_by": "AJ"
+    },
+    "5479e6c7-0c17-4c20-9d26-d31d03134063": {
+      "id": "5479e6c7-0c17-4c20-9d26-d31d03134063",
+      "clinic": "Crossroads Animal Hospital TX",
+      "qb_customer": "Crossroads Animal Hospital TX",
+      "billing_month": "2026-11",
+      "quarter_covered": "Q4 2026",
+      "route": "direct",
+      "gross_overage": 987.0,
+      "credit_applied": 0.0,
+      "net_amount": 987.0,
+      "date_billed": "2026-12-01",
+      "invoice_no": "",
+      "paid_at": null,
+      "paid_amount": null,
+      "paid_note": "",
+      "notes": "",
+      "created_at": "2026-12-01T20:47:47+00:00",
+      "created_by": "AJ",
+      "updated_at": "2026-12-01T20:47:47+00:00",
+      "updated_by": "AJ"
     }
   }
 }
