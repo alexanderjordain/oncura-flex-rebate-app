@@ -3367,6 +3367,41 @@
       ],
       "note": "71 new credit memo(s) recorded; 0 were already in ledger",
       "entry_hash": "f3bb47f8c435bd4f22e354bafed498793e285ee67320613e119a7d5aa71b607b"
+    },
+    {
+      "id": "944b7823-98e7-4fa1-9b05-2da51d3f5b95",
+      "timestamp": "2026-12-01T20:02:58",
+      "cycle_type": "stage3_recapture",
+      "approver": "AJ",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "sales_class": "03-Telemedicine",
+        "start_ref": 49672,
+        "next_ref": 49689,
+        "quarter_window": "2026-09-01..2026-11-30",
+        "source": "opd_live",
+        "opd_invoice_count": 1960,
+        "opd_components_mismatch": 58,
+        "opd_orphan_count": 0,
+        "opd_orphan_total": 0.0
+      },
+      "source_file": {
+        "name": "opd_odata_live",
+        "sha256": "93c8f96d61df39a9c482f5178434c950752c3a061d1231569731ae7c4f543837",
+        "size_bytes": 1960,
+        "fetched_at": "2026-12-01T19:55:14+00:00"
+      },
+      "outputs": [
+        {
+          "name": "unused_recapture_invoices",
+          "sha256": "2d642c174405ce56378b4d252c7b4101745e41a9e559b3eaf94708d98af426a7",
+          "row_count": 17,
+          "total": 60813.0
+        }
+      ],
+      "note": "17 new recapture invoice(s); 0 already in ledger",
+      "entry_hash": "f870f70c9af0548911616ab9e3035d152ba3f7e4665fdde93f6b7b1ff58fafbd"
     }
   ]
 }
