@@ -3311,6 +3311,37 @@
       ],
       "note": "6 new payment(s) recorded; 0 already in ledger",
       "entry_hash": "0d1be8d47fabb47828706f678a8ba24b5f578c01d7355cb099f1d806ba888bb3"
+    },
+    {
+      "id": "a2970c48-d61e-4b80-959e-20ce16c2f074",
+      "timestamp": "2026-12-01T19:50:33",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "AJ",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "company": "GreatAmerica",
+        "payment_date": "2026-11-24",
+        "applies_to": "",
+        "invoice_date": "2026-11-24",
+        "start_invoice_no": 50000,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "Remittance Detail Downloadable (44).csv",
+        "sha256": "81dded147e07ec4d8318d50bcbc4d9d74bf5fe71492d406beb596ccd44609d05",
+        "size_bytes": 1135
+      },
+      "outputs": [
+        {
+          "name": "flex_payments",
+          "sha256": "aef29c10823247d8cb684a7b4067ab8952e70009f646f27a4852fb236ef7283e",
+          "row_count": 4,
+          "total": 3665.54
+        }
+      ],
+      "note": "4 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "88d45bc25cd62d8779ca5994bc3bf009cbd11fe8d86b858a932ffa6fe383b6d3"
     }
   ]
 }
