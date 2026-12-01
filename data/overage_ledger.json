@@ -735,6 +735,27 @@
       "created_by": "AJ",
       "updated_at": "2026-12-01T20:48:00+00:00",
       "updated_by": "AJ"
+    },
+    "2ecd943d-69d8-4354-9f99-0f448f8d80bc": {
+      "id": "2ecd943d-69d8-4354-9f99-0f448f8d80bc",
+      "clinic": "SVP Lynn Animal Hospital",
+      "qb_customer": "SVP Lynn Animal Hospital",
+      "billing_month": "2026-11",
+      "quarter_covered": "Q4 2026",
+      "route": "direct",
+      "gross_overage": 662.0,
+      "credit_applied": 0.0,
+      "net_amount": 662.0,
+      "date_billed": "2026-12-01",
+      "invoice_no": "",
+      "paid_at": null,
+      "paid_amount": null,
+      "paid_note": "",
+      "notes": "",
+      "created_at": "2026-12-01T20:48:02+00:00",
+      "created_by": "AJ",
+      "updated_at": "2026-12-01T20:48:02+00:00",
+      "updated_by": "AJ"
     }
   }
 }
