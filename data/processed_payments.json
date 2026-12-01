@@ -479,6 +479,14 @@
       "uploaded_at": "2026-12-01T19:49:06",
       "row_count": 2,
       "note": "Stage 1 / GreatAmerica / pay_date=2026-11-10"
+    },
+    {
+      "sha256": "b0a37f6aa4f61fed4f3127cec539ac0630b84bf647ee9d479e8b59da9ddd1820",
+      "filename": "Remittance Detail Downloadable (43).csv",
+      "company": "GreatAmerica",
+      "uploaded_at": "2026-12-01T19:49:42",
+      "row_count": 6,
+      "note": "Stage 1 / GreatAmerica / pay_date=2026-11-17"
     }
   ],
   "payments": [
@@ -16551,6 +16559,66 @@
       "payment_date": "2026-11-10",
       "amount": 935.08,
       "recorded_at": "2026-12-01T19:49:06"
+    },
+    {
+      "fingerprint": "64877e4f9779d46409ac265e3034646cd688cf90cab587724debbf14dcd4253e",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "022-2007199-000",
+      "qb_customer": "Allen Veterinary Hospital",
+      "payment_date": "2026-11-17",
+      "amount": 33186.24,
+      "recorded_at": "2026-12-01T19:49:42"
+    },
+    {
+      "fingerprint": "e572078df3d79d8caeb994a12d1c38cca3b49bf3bf5137977d9a7bb493e100ec",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43238230",
+      "qb_customer": "Clark Veterinary Hospital",
+      "payment_date": "2026-11-17",
+      "amount": 921.84,
+      "recorded_at": "2026-12-01T19:49:42"
+    },
+    {
+      "fingerprint": "2d86ba3bcdec825771537b6c02007f68d2348e29d6488856a42daa2d966826e3",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43252847",
+      "qb_customer": "Woodland Veterinary Clinic - CO",
+      "payment_date": "2026-11-17",
+      "amount": 935.08,
+      "recorded_at": "2026-12-01T19:49:42"
+    },
+    {
+      "fingerprint": "a780038eada2c016e1d39ab7ddcb963b90c24bced6eb21a9c3ac2766de3d13d2",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43253564",
+      "qb_customer": "Ridgeview Animal Clinic",
+      "payment_date": "2026-11-17",
+      "amount": 920.8,
+      "recorded_at": "2026-12-01T19:49:42"
+    },
+    {
+      "fingerprint": "3cc2183cebed397b49d641fbdfb6e23151501540e8214aab681406284e9d6bac",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43494803",
+      "qb_customer": "Allen Veterinary Hospital",
+      "payment_date": "2026-11-17",
+      "amount": 921.84,
+      "recorded_at": "2026-12-01T19:49:42"
+    },
+    {
+      "fingerprint": "afc5def4a0bad7a2ded97266515415869d6c1463268da175e974163e50ee1040",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503272",
+      "qb_customer": "Day Hollow Animal Hospital",
+      "payment_date": "2026-11-17",
+      "amount": 939.08,
+      "recorded_at": "2026-12-01T19:49:42"
     }
   ]
 }
