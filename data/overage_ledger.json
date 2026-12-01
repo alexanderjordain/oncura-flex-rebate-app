@@ -651,6 +651,27 @@
       "created_by": "AJ",
       "updated_at": "2026-12-01T20:47:52+00:00",
       "updated_by": "AJ"
+    },
+    "5a7310c0-dcad-4009-b937-95df9c7aa7ea": {
+      "id": "5a7310c0-dcad-4009-b937-95df9c7aa7ea",
+      "clinic": "Pine Tree Veterinary Hospital",
+      "qb_customer": "Pine Tree Veterinary Hospital",
+      "billing_month": "2026-11",
+      "quarter_covered": "Q4 2026",
+      "route": "direct",
+      "gross_overage": 1892.0,
+      "credit_applied": 0.0,
+      "net_amount": 1892.0,
+      "date_billed": "2026-12-01",
+      "invoice_no": "",
+      "paid_at": null,
+      "paid_amount": null,
+      "paid_note": "",
+      "notes": "",
+      "created_at": "2026-12-01T20:47:53+00:00",
+      "created_by": "AJ",
+      "updated_at": "2026-12-01T20:47:53+00:00",
+      "updated_by": "AJ"
     }
   }
 }
