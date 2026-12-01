@@ -487,6 +487,14 @@
       "uploaded_at": "2026-12-01T19:49:42",
       "row_count": 6,
       "note": "Stage 1 / GreatAmerica / pay_date=2026-11-17"
+    },
+    {
+      "sha256": "81dded147e07ec4d8318d50bcbc4d9d74bf5fe71492d406beb596ccd44609d05",
+      "filename": "Remittance Detail Downloadable (44).csv",
+      "company": "GreatAmerica",
+      "uploaded_at": "2026-12-01T19:50:31",
+      "row_count": 4,
+      "note": "Stage 1 / GreatAmerica / pay_date=2026-11-24"
     }
   ],
   "payments": [
@@ -16619,6 +16627,46 @@
       "payment_date": "2026-11-17",
       "amount": 939.08,
       "recorded_at": "2026-12-01T19:49:42"
+    },
+    {
+      "fingerprint": "80a4af3905124b4070ba3021593c0ab6beab79946f8d2dae11ac8d775f1a2d46",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43500385",
+      "qb_customer": "Galloway Village Veterinary",
+      "payment_date": "2026-11-24",
+      "amount": 896.98,
+      "recorded_at": "2026-12-01T19:50:31"
+    },
+    {
+      "fingerprint": "6558964f9cf569e09c243ed636a88d1e61be95f1c2645a18522a805df818e09a",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503293",
+      "qb_customer": "A Caring Vet",
+      "payment_date": "2026-11-24",
+      "amount": 912.68,
+      "recorded_at": "2026-12-01T19:50:31"
+    },
+    {
+      "fingerprint": "4fcac589ef17804304084bbf0b48bcfd1b2ac98fa52809393cd697161e890f6e",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503297",
+      "qb_customer": "Goodfriends Veterinary Clinic",
+      "payment_date": "2026-11-24",
+      "amount": 935.08,
+      "recorded_at": "2026-12-01T19:50:31"
+    },
+    {
+      "fingerprint": "4632eba74317f2c1f46dbfda9e89e7151eee2937a539e292875cebba59cb0834",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503585",
+      "qb_customer": "Logan County Animal Clinic",
+      "payment_date": "2026-11-24",
+      "amount": 920.8,
+      "recorded_at": "2026-12-01T19:50:31"
     }
   ]
 }
