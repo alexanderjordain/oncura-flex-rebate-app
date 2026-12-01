@@ -3342,6 +3342,31 @@
       ],
       "note": "4 new payment(s) recorded; 0 already in ledger",
       "entry_hash": "88d45bc25cd62d8779ca5994bc3bf009cbd11fe8d86b858a932ffa6fe383b6d3"
+    },
+    {
+      "id": "f50451ce-6c0f-4e08-92cd-398ff52ea5ca",
+      "timestamp": "2026-12-01T19:54:30",
+      "cycle_type": "stage2_credit_memo",
+      "approver": "AJ",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "start_ref": 49601,
+        "next_ref": 49672,
+        "payment_count": 71,
+        "skipped_unmapped": 0
+      },
+      "source_file": null,
+      "outputs": [
+        {
+          "name": "credit_memo_import",
+          "sha256": "a6fd17a9ff8999f2893a01e51150577fd8bbdd90a7b4814b35ef529398c156d8",
+          "row_count": 71,
+          "total": 65167.61
+        }
+      ],
+      "note": "71 new credit memo(s) recorded; 0 were already in ledger",
+      "entry_hash": "f3bb47f8c435bd4f22e354bafed498793e285ee67320613e119a7d5aa71b607b"
     }
   ]
 }
