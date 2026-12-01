@@ -17547,6 +17547,166 @@
       "payment_date": "11/30/2026",
       "amount": 3218.0,
       "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "9e453a234c43606ec2c5b12e791729363f4d320cd79e82b5f22ffccd2ec830dc",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Abell Animal Hospital",
+      "qb_customer": "Abell Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 1407.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "6ba647e646d3b3f8df7480347f0c9128ca8ee4fe556fce22b1817fff0806e52c",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Animal Medical Center of Redlands",
+      "qb_customer": "Animal Medical Center of Redlands",
+      "payment_date": "2026-11-01",
+      "amount": 2237.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "c7bbb1f7f15b0aaab046f1a082546d73ccf275bec114e69da8dcd0c366391bc2",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Chenango Animal Hospital",
+      "qb_customer": "Chenango Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 3027.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "71a3f896df8a1576c847926af0e5a0a144bb6b87be3b96fd3379fe5c21f27492",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Crossroads Animal Hospital TX",
+      "qb_customer": "Crossroads Animal Hospital TX",
+      "payment_date": "2026-11-01",
+      "amount": 987.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "dfbbbc60e85de6336175135de0381a40e758761f109464c3497fede59bd51ac2",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Day Hollow Animal Hospital",
+      "qb_customer": "Day Hollow Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 962.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "944f6bfa2547ab7e5a2b8218f29f2ec55b3a05c44b653bab720b9908c8f6e823",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "La Canada Pet Clinic",
+      "qb_customer": "La Canada Pet Clinic",
+      "payment_date": "2026-11-01",
+      "amount": 5812.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "b02897116027cafcaa1ab8101eb043fcb12611d1ee1e886cfff6502f29cf27a7",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Mohnacky Animal Hospital of Carlsbad",
+      "qb_customer": "Mohnacky Animal Hospital of Carlsbad",
+      "payment_date": "2026-11-01",
+      "amount": 852.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "ddf27ff3510e8ea27d4eba3dea54ace9d4406449510448a8c94fce6c82235f1b",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Pine Tree Veterinary Hospital",
+      "qb_customer": "Pine Tree Veterinary Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 1892.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "841f6ff3f962d420f324738fc5f28db26e933e52ba20bd1dcba3342a8603640e",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Riverdale Integrative Veterinary Care",
+      "qb_customer": "Riverdale Integrative Veterinary Care",
+      "payment_date": "2026-11-01",
+      "amount": 392.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "9c470bf24b691822328e6be312b229eac5b8df4e8ab769823f5378e97875b2ac",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "Riverlin Animal Hospital",
+      "qb_customer": "Riverlin Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 3842.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "be1fbf3cd627521fe592444309dec00cb945a42e68033e5fec8d9e4dec2fb8cb",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "South Bay Veterinary Group - Charles St",
+      "qb_customer": "South Bay Veterinary Group - Charles St",
+      "payment_date": "2026-11-01",
+      "amount": 7317.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "9e52f8d78ef3a61418c40af5559fb6310665d8c9f697f4508afece2b6fc03b3e",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "SVP Lynn Animal Hospital",
+      "qb_customer": "SVP Lynn Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 662.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "de59833f95a91df67841521d4a2fc5a183b55a996ee5cd9c0e44b72d181e9089",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "The Scaredy Cat Hospital",
+      "qb_customer": "The Scaredy Cat Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 3077.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "8348db3378a566ce7aa62ed0b92da8500cb21d1e26d3cb92f4298ecc6c46c169",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "TVC-Driftwood Animal Hospital",
+      "qb_customer": "TVC-Driftwood Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 502.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "49c7fb76ac0ca37180736017adcd27e2f4ddf0cf55466bf0bd1690d3723d6499",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "VETFORPET Wellness & Emergency Animal Hospital",
+      "qb_customer": "VETFORPET Wellness & Emergency Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 212.0,
+      "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "1c4317844b593b2b6acb4c6aeb698fc49fdf8862f0302369c2262e1b2e8099ba",
+      "company": "INTERNAL",
+      "kind": "direct_overage",
+      "contract": "West Hollywood Animal Hospital",
+      "qb_customer": "West Hollywood Animal Hospital",
+      "payment_date": "2026-11-01",
+      "amount": 32.0,
+      "recorded_at": "2026-12-01T20:47:37"
     }
   ]
 }
