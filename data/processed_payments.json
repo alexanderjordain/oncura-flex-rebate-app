@@ -16667,6 +16667,716 @@
       "payment_date": "2026-11-24",
       "amount": 920.8,
       "recorded_at": "2026-12-01T19:50:31"
+    },
+    {
+      "fingerprint": "233a23171055ad50acf14321e6a8fc375d56972e752266972399c882efe7b386",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "6558964f9cf569e09c243ed636a88d1e61be95f1c2645a18522a805df818e09a",
+      "qb_customer": "A Caring Vet",
+      "payment_date": "11/30/2026",
+      "amount": 1087.32,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "66b8659dd16dbe847dc4d779b3c542f5517a509e7df78fd03522a0e139b1ea86",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "e69108fe76b5f81f67a9bbad3391858644f347778267d61e30056328325dbd63",
+      "qb_customer": "Abell Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "5cf000dc5318b51a66d5c56125ae9fe69f2d7652e86586736282f3d9a08d07ab",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "76af749f79bbfdf0d80e1f8269acdab2a92b94a95a4e488881b17a2bf13f0648",
+      "qb_customer": "Allen Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "6c0070a8fbfd85b4956b023175113cd3323bbcff9a9abbbc0f95d45fcd62451c",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "64877e4f9779d46409ac265e3034646cd688cf90cab587724debbf14dcd4253e",
+      "qb_customer": "Allen Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "2ea1b913e429d97d46d78a9e3ca38c155f3558336a5ecde180fe1e8fe5ad43a8",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "3cc2183cebed397b49d641fbdfb6e23151501540e8214aab681406284e9d6bac",
+      "qb_customer": "Allen Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "41494a3a1922acf9f5b9bc9b19d0100ad9ec51410b8693b2a2d167b73286f029",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "30b8948173c03bde0728c4a94d436eb15e065acdf44bddf7ab60a175e47f9be2",
+      "qb_customer": "Animal Care Experts",
+      "payment_date": "11/30/2026",
+      "amount": 712.44,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "fa001cb8a4e1986908437b8e90d62d42003bee2791ecc3ee7000e97bbeb84ff0",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "8843ed88f63fa6d9fa31cace4d69ded73e8740705012d6ca350bdcfb4344b380",
+      "qb_customer": "Animal Health Center of Santa Clara",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "73774d37c018e6d5d8ab8b5c8f6a7691351e3cadda2763c47a7916529b671436",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "8b2c5a09a978013d9ad585539dd54553acb6a2dedaf0e0c3daede985bcf14227",
+      "qb_customer": "Animal Medical Center of Redlands",
+      "payment_date": "11/30/2026",
+      "amount": 829.08,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "5f76f6ee37cde8a9c0333fe551e778e23a06e4cb731d6b32e447b8c98b915277",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "20a11733f84181b6968acd114d7295e69aa01094ad7c6f309f02bef39ce62a82",
+      "qb_customer": "Baseline Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "b0676922fd1ee3fe44f186289547a1392d996df1cece74155d43a2d654ca0ef2",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "6fa0bb83e407b0691da9cfa0d0e5db6d30e51724cd721fe7b32de4a0af8c0027",
+      "qb_customer": "Berkeley Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "746b3bcb6c19f5e95b60ed7cd951f7a4639246d3fa902b643306bb7ee21596d8",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "bec463f5700084f31e8275614ff62da0c7dec898eed843f4383a68c0e7ee43f2",
+      "qb_customer": "Best Friends Pet Hospital - CA",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "07d09f802a380010ba52496fcee915d2cbe3e5ceda14ee97a332ca1338f58ecc",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "38ac6c7bd3ddeac9a4413c9eb206a77e255418ced0019e344bbc1e48b2ccee63",
+      "qb_customer": "Bridges Professional Park Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "0419177a6e13698019f0114099ef02f84d18091ea3a785de51f0ab2a27acdb05",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "a3fff703a023f6cce36686a1aead9bf654bb976f73d7cc2ba3616284707989cc",
+      "qb_customer": "Cedar Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "972d4401328cd8b8f1776e55205490a9f7bda8bb69ffe6edb41814798e7ef1e4",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "e9949855e66e2ba33b3e5db02566f508cad5b5eba091d1c9c88b71cb68d2e8d4",
+      "qb_customer": "Chenango Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "2edbf8f08765cb660a2c9e144363103997e8a4c009e424bc72d2d3f4f0b5dbf9",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "32425d9d2caa1ddca48d94edde7e51a6b5c4e654741a3b7ff6559256f0053b8a",
+      "qb_customer": "CityVet Preston Forest",
+      "payment_date": "11/30/2026",
+      "amount": 815.9,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "f10c80ddf82c4627177fb68450b917d96347f1976e3f7fdd449fa390c8714770",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "f346b584b1afb3bf7969090c508f795ab9ef1ac45df19b1ddb39d3c8c0b45106",
+      "qb_customer": "CityVet Whiterock",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "8a4bf87b5b7f5e672a4f14c6dde4d8c710e7cf655cb611c52a5eb5ff8d5c4fdb",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "e572078df3d79d8caeb994a12d1c38cca3b49bf3bf5137977d9a7bb493e100ec",
+      "qb_customer": "Clark Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "e434dc51d3729fee800110916c987da59493dd7a6a2123ac61dfadd317f9a03a",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "6ed5322bdc08c87248a92cad57e60ebff200cd17b056575121de5974c13888bb",
+      "qb_customer": "Clinica Veterinaria Acuario",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "6ea8c1a522844f8c7060c41e5c0d75973b4ce3d4357dabf800a931dc75a86582",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "f4d76088c91937df019eef8aac73d1b1ee16dc0e6cc017ec264e338515155973",
+      "qb_customer": "Clinica Veterinaria Diaz Umpierre",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "0ef4235693b853cc635faf8ff462feac2b60648fbe32cdb5655ea21731a4f5ba",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "b115af5f8c93c00334b4b06dd5208869129f01ebce8cda7b1f1f3777772be38f",
+      "qb_customer": "Clinica Veterinaria Gardenville",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "2025e8356cf73b3e3a2ed45f36eaf37a8942adceb7cdf6bb3e7d6d8da21ae92b",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "aa29d3bc8bb37966cc6fb917628dab9e1e48373b8f8a00429a2efc79cd78c534",
+      "qb_customer": "Crossroads Animal Hospital TX",
+      "payment_date": "11/30/2026",
+      "amount": 760.92,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "4b11b82b2d5a4493909fc86837596055a9bbb6ee99bcc2534481b64c54e68e98",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "afc5def4a0bad7a2ded97266515415869d6c1463268da175e974163e50ee1040",
+      "qb_customer": "Day Hollow Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 760.92,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "ff8199114deda52962524c2bab06d2021482f658c6b794fb287ecec15f4d4536",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "c465a65a12ef063b3a49d4656678c0129be7cb3465fcc7f696d5bb7820994a17",
+      "qb_customer": "Delmar Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 805.71,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "ea0be6825aa3dd49e2e9a6623fa9b441beadee57f4afd3df96be681d121682cf",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "ac20ee2cbd4e60229ce96cc95e96e7dfab7cc79cc191503d740a0efd02161ddf",
+      "qb_customer": "Desert Ark Veterinary Hospital AAHA - Avondale",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "bae5feab733f559b0f3bf17c1419cb18bf69d4534f5a591b77456fd7830fff16",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "cb1ee8246c6eb17220ad20b8f1ada7af6d42a87523661d2ec5fa81377bbc11fe",
+      "qb_customer": "Doctor Pet Puerto Nuevo",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "5fb78bfac757fda5d2f617fa2a893a160a0ff692ccf4a04f7e62ee513340ce65",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "01450dd867f429e33fde3aa4ec5038a4f81208b91a5ab50c63b2c1f44680133b",
+      "qb_customer": "Encanto Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "173b33f1fd8d16d1c9852ae94ccb41d0bdf30f0802dd9890bd452a2666fb1033",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "e6056f20e0976e570031fd2a2526b9614e463357599fbee058f203a7def394db",
+      "qb_customer": "Galloway Village Veterinary",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "41397486b75abf6b0593f3f251765957e2e40cc669061d7963a4af7bfc7bcb40",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "80a4af3905124b4070ba3021593c0ab6beab79946f8d2dae11ac8d775f1a2d46",
+      "qb_customer": "Galloway Village Veterinary",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "133e20624059db31198d0022035d66547046f01c32f1b883ae10d94dbcb2864e",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "e7fbd491664a10d016d24c9b429f864d510888d4d94e9e4fb968bbecd46b2765",
+      "qb_customer": "Goodfriends Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 964.92,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "395fb2450db2faee9563cf24896f7805596aac23a148dd27b3c72d62ed959f61",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "4fcac589ef17804304084bbf0b48bcfd1b2ac98fa52809393cd697161e890f6e",
+      "qb_customer": "Goodfriends Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 964.92,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "25644206fce8e07a6296ead1964668047ec956f4648c82e5071bc79e3a234756",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "2b26847daff277fbd77ba5f5938bc39e94e3ab9eac125db33e59cb92954301da",
+      "qb_customer": "Hospital Veterinario Condado",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "f5628774e1172f534fd699113c16e900b2eebd581751206fa971f56df6f16c1c",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "fc5ac93a719006f06715d31ced53b699a9f1e3296f1baa32794c494b6367a88a",
+      "qb_customer": "La Canada Pet Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "97e8ef2f02a9328bc2f88bbb27c3cb6ab6e318070686eb996440b8832dc55f11",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "cec1c9477c9ea824e11fa08ad753fb6be77733e475b70a5256eb5136912be61a",
+      "qb_customer": "Lake Road Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 989.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "642f46a42124f203ce1bf1212ca4eb60b2d5131ece9e5f33fbbc8db22460beb0",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "0d0446da951e27a70376d98e5f37b810bde2fea43b0a5ce07a3edda6146b34d7",
+      "qb_customer": "Liberty Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "8607eb6e3234a9cc5e687d13f0ad481fad25018891973db44d2357bc9e891962",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "7b5ed2da28d646cd4a694f4b7a873c8ac87ced2c5aecda935f9600cde654cbf3",
+      "qb_customer": "Logan County Animal Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 979.2,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "043cb49d5d9c789a7aa05728f9b302ce3e501218587cc75022ab589b1aac0943",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "4632eba74317f2c1f46dbfda9e89e7151eee2937a539e292875cebba59cb0834",
+      "qb_customer": "Logan County Animal Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 979.2,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "3f895244db0a8991e9302dfdfea05bb3e045cf7c109781cb746323221947e673",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "fc6920aa9727201483d1d8a463052e7a26cd8018e77a4a3647530dd7fddb169b",
+      "qb_customer": "Luv-N-Care Animal Hospital of Windermere",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "f08b281ea96f63646c929a6b87ee46e7f755274d304281ac4a6d8dca32265c88",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "e080b20ff8075dfb7047a2720098d64c158d7c7ba594d849ee059b6515dd8da1",
+      "qb_customer": "Marin City Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 829.08,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "f6fc272a7ba118b28dc618f20f82628d695e7cbff1f36654bbd66c0323bdd8ef",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "23069ae4ee6f4ccffc6a28cbe6f1634f95222bcc11b3059b68171539adef60a1",
+      "qb_customer": "Miller Mobile Veterinary Services & Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "2859b372202942f8fba08294bfed0150e7b469c4dba492f9ba841208df12d2f9",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "03579a36ecda5a73bfe307473663c0d6ece71ae97d0027d2a736a9efac8d2583",
+      "qb_customer": "Mohnacky Animal Hospital of Carlsbad",
+      "payment_date": "11/30/2026",
+      "amount": 999.31,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "5eb871d0f9308c24a21a4bbdc0a3ba9715f262550f18b7fe24fcf8c503a5033a",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "fae85505c5254695ca9b432d8ae961b8bfc027c079def238e94c90cd41c52d70",
+      "qb_customer": "Northwest Animal Hospital - Grapevine",
+      "payment_date": "11/30/2026",
+      "amount": 771.36,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "c9bf0024a9e8ebe02ef30056577216a65193d6d8116f934febc4ecb3eb1865b4",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "f17b8df465cc564ec1f0374c35042da11acfa031401253d86eaf5d01164c9074",
+      "qb_customer": "On Point Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "87e78c8a4c00694a906136aa94d6ba7d54a22eb476dfcff05de3a3dd0a3102d9",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "edc82e4c169c45c2f859cb5d0824844fc2938e5106342fe0d8acdc55abdfdd05",
+      "qb_customer": "Orchard Lake Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "effc5f5a015a4a74327638e5ae409660ff5dd6ce75f667611d89745c861f44a3",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "3bd474a2c48fe2d78ad766dfce65a4dc65557068ce4417b40df547864c09fb3d",
+      "qb_customer": "Pine Tree Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 700.95,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "d83e1afd503b93c4f19997b6d22f1052376a0663232f636df01ca576ebc1940b",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "7eb71553a3928f9836714df1006da1dac18d7afd5c77b80d4a834a85a5fd418d",
+      "qb_customer": "Reata Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "e16d80bfd8292db3467e4f4e2a243359ea3dfb65e73a631c4b7fa4b6a065f368",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "a780038eada2c016e1d39ab7ddcb963b90c24bced6eb21a9c3ac2766de3d13d2",
+      "qb_customer": "Ridgeview Animal Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 979.2,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "9ae37eb3ce33044e40285a80b6f5530d68e03ecbf3534b9b23eb49f79b31f4f7",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "705093c7cefc9b3bf4b0fca805cb09eb5f1e282ec6a4e336d1bcafd363bfd3a9",
+      "qb_customer": "River Trail Animal Hospital - Memorial",
+      "payment_date": "11/30/2026",
+      "amount": 978.17,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "1ba60ad321a0b9fcbfad303d6d8710b2e982ea29f44acf07f7cfcbaf3c75d39f",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "f4f720fc930d555c7d3164a0f7893070bc375fca3d290810933b5f95beddf4f7",
+      "qb_customer": "River Trail Animal Hospital - Tulsa",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "4135156c64b24f850fd259425df0784ff01a1ad0b16d03e9cfe3b95d60cf3bff",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "091e24265f2cba11cfe90f0361238edf80d62d7b73ff48c660411831e93fe1fd",
+      "qb_customer": "Riverdale Integrative Veterinary Care",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "38eb5409b27551baf292d4ca5c92cf10cfe5ac5dba844af824bc02f042b2f24c",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "091b27507cd7d5d7499fc091fb4d350c25b6375e4c8b7d7353f6d34cbbc7fed2",
+      "qb_customer": "Riverlin Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "f6c6ad91c08bd025b13537e70657ee43bb4064801bd0374692e9c026fa4422ca",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "755583a48bcd4fa2ab2c8be979387518ea9f657883e87828dd8261bcca06d75e",
+      "qb_customer": "Silicon Valley Pet Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 829.08,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "ffef4ca7862643871bd615bf6d960cfca24bc684159be05845bd6d7fd4cf20bc",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "3415d5bb9bb69c028c1d572f2dcd987e045fab02d2d37f3a31a5e6dddba88a4c",
+      "qb_customer": "South Bay Veterinary Group - Charles St",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "7ba5f94e38b8ad8230fbb3d8ccaf6a1d9c9f1dc25a0860768319d5287654bdc3",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "6be18194652d693c00ce705a2f330295697c1943e7b3d264696a58256408e6f2",
+      "qb_customer": "St. Michael Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 1029.86,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "dc63eae5e5079b90207e6b0a9221e79a06b11897b45a3e3c3c2026d0f71f3423",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "509112cfcd6851e2f4ac56216acf335d88c9cdb82fb79931ffbded98a2148fa3",
+      "qb_customer": "State Line Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "51d0f022a3e01583f6b4af5b650eb7a731bcbb3220b60d15375371a177265a5d",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "679dba0227bbb96e02a44a370fe2f3fa3526a1036fa300714b89b97b30c64dde",
+      "qb_customer": "Sycamore Veterinary Services",
+      "payment_date": "11/30/2026",
+      "amount": 989.45,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "71aa2802d8b5abc8b5f6fbe675c42ed1573d0957d716cbfce66078dedf70484a",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "07fa468ff9c0e66f3a336d716cf28d3ef81e602ae7b7aabd2f073f400e1bff76",
+      "qb_customer": "The Animal Hospital of Telluride",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "2dfe27a5c2f493235464941a001f78485a6f7b8046ecc2f3da03dd39718d4f48",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "64a062b14b349c4e89c2ee918d147092b17eede6bcd4606cdd3810e504addb46",
+      "qb_customer": "The Scaredy Cat Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "dc9406e2fdd02a3967c98b65ff7910f7bdabb2a8e4c92970e70895ac4da42f63",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "5349f29a47a17bcc7317e25c8aabe245e66234fda42c96d973d1392f245fa296",
+      "qb_customer": "TLC Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 703.02,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "79ebc69b486f3d91e6d4bcefcda06d7247d1dc8e6e9e0928a342d47cb28e1e0c",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "04d032738fe8dcf5ad23478c8b8e835a80f1aeebd429ad08c34d397175b46b0f",
+      "qb_customer": "TLC Pet Hospital NM",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "7eb45ad6307519fc3bee21bb03ce08c06cd160be2df4e007e5bd7944cb5e64ad",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "b38fad5820cbaecd53ab731803599eca6aad315352a01d71ba84d0c851110004",
+      "qb_customer": "Trinity Pet Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "67226fd03aa3e2eedcbbed71c6a0bb4463f103996071e97ac5592c5f7068cd94",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "c35828e75109860a53754e74ab41cfc00f368c08ad5abc25ae114513e6da4308",
+      "qb_customer": "TVC - Foster Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "1e0fb24ef25660008d6d18fd2cbfb092e116a107493b231569c8da99fcaacdc9",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "158dd61ce981b551af08db812a5a2735ff20775544a1f03340d2f977466bd844",
+      "qb_customer": "TVC - Harborside Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 771.36,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "c44fabcd60a968ee58dc04b7966b87d85b7365f52c39180147851956f9413c07",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "89042e386a0a4dff32922d8d184c4122d802beca19ce94ede8c27b0136e47bcb",
+      "qb_customer": "TVC - Kindness Small Animal Hospital - TX",
+      "payment_date": "11/30/2026",
+      "amount": 823.19,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "38725c9cbfe3ba92f65717187771c41f2e37c9f099b36f21a56366e643c0f836",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "f5ae5c2aa2bd2c2d382f4d2366cc5b2bdeef09f95d0fba00936164cdae96e0d7",
+      "qb_customer": "TVC- Berkley Pet Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 978.16,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "93f0180009ccd8f73a5b625c9c28a0a2bb1c50d1e4cd75a334e355c7346a0bd6",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "d0ad4f8fcfe83e34a0152368911b5b324794eb599027606829f3068e578c1c12",
+      "qb_customer": "TVC-Driftwood Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 666.85,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "fed54fdbaee7cf0c3d89596d8d503e1c06d22763e7cd46927514df997654b816",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "6ad18fe68683549c82e47140d93cdce37119f02467af3a46d1d2c94579dfd7a8",
+      "qb_customer": "TVC-Luv N Care Animal Hospital - Longwood",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "b278062e3cf5b9f6e504d29c2cddb72ddd998789f7678f975629f3fa9c1c5534",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "79b6046290150eb0f256a4e63584ba71fdabd980956ab5b4e66b83c2b719674e",
+      "qb_customer": "VETFORPET Wellness & Emergency Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "ad3888be2244fc6d9a18f55583880c637687b1e241de0d6c9d5acda336b5d349",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "9ef2fab4fdf2cdfa4091aa898141ac0cde9134dce722617675622da139d4b87e",
+      "qb_customer": "Waldorf Emergency Care",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "b84f1fb4dfb99a9404a53f380b3e6e1b7a48f2d951a5edf142f9ae475280a97b",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "6a9c3086c4f1ccd6003345c8ec6a64c9fa85d696bdbfc3ea8d5b2fbf216735f3",
+      "qb_customer": "West Charleston Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 964.92,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "15d799e7af03875df437b8395c45615ae71177345ec5c0798ac44039eb12a60d",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "dd55582579aa0f1b07536a0fc8dd6a1a6104a48d665d20a4a4db2a85b669f915",
+      "qb_customer": "West Hollywood Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 982.29,
+      "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "156d8ef2d7914abb9a39d389941f14d9e57517b28639cb7b6d3868e672795949",
+      "company": "INTERNAL",
+      "kind": "credit_memo",
+      "contract": "2d86ba3bcdec825771537b6c02007f68d2348e29d6488856a42daa2d966826e3",
+      "qb_customer": "Woodland Veterinary Clinic - CO",
+      "payment_date": "11/30/2026",
+      "amount": 964.92,
+      "recorded_at": "2026-12-01T19:54:27"
     }
   ]
 }
