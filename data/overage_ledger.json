@@ -714,6 +714,27 @@
       "created_by": "AJ",
       "updated_at": "2026-12-01T20:47:59+00:00",
       "updated_by": "AJ"
+    },
+    "60a220a4-73fa-41ac-89c2-555989075f3f": {
+      "id": "60a220a4-73fa-41ac-89c2-555989075f3f",
+      "clinic": "South Bay Veterinary Group - Charles St",
+      "qb_customer": "South Bay Veterinary Group - Charles St",
+      "billing_month": "2026-11",
+      "quarter_covered": "Q4 2026",
+      "route": "direct",
+      "gross_overage": 7317.0,
+      "credit_applied": 0.0,
+      "net_amount": 7317.0,
+      "date_billed": "2026-12-01",
+      "invoice_no": "",
+      "paid_at": null,
+      "paid_amount": null,
+      "paid_note": "",
+      "notes": "",
+      "created_at": "2026-12-01T20:48:00+00:00",
+      "created_by": "AJ",
+      "updated_at": "2026-12-01T20:48:00+00:00",
+      "updated_by": "AJ"
     }
   }
 }
