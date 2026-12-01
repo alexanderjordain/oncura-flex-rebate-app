@@ -17377,6 +17377,176 @@
       "payment_date": "11/30/2026",
       "amount": 964.92,
       "recorded_at": "2026-12-01T19:54:27"
+    },
+    {
+      "fingerprint": "694d0d7a05074015fe557ab0c9f330ab6d9bef6b24af0c718aa3f957628c23c4",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Clinica Veterinaria Acuario",
+      "qb_customer": "Clinica Veterinaria Acuario",
+      "payment_date": "11/30/2026",
+      "amount": 4727.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "62399377c622ba1692374f533d6e581669a654321ff403bcd3f1462a79d54bf3",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Clinica Veterinaria Gardenville",
+      "qb_customer": "Clinica Veterinaria Gardenville",
+      "payment_date": "11/30/2026",
+      "amount": 2439.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "9963efcadbb32129ccde742dcd48a43824c501184f407b5a152564aaf413582e",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Delmar Animal Hospital",
+      "qb_customer": "Delmar Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 2284.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "48671210d48b673b6e139d279dcd7c01329c7a4fe724d9657ca156e8f01075a0",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Desert Ark Veterinary Hospital AAHA - Avondale",
+      "qb_customer": "Desert Ark Veterinary Hospital AAHA - Avondale",
+      "payment_date": "11/30/2026",
+      "amount": 4428.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "44af9b707fd50e396c62dd083877306b76d483a9bd5e16acf0c1fe11612f6493",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Encanto Animal Hospital",
+      "qb_customer": "Encanto Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 5700.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "b6ec0da607483ab565dcab534d18c853fe158e9be5d3228546c609198990567c",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Goodfriends Veterinary Clinic",
+      "qb_customer": "Goodfriends Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 3123.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "996a33a7038914556cd53bb0cac4d52cbe844eb5d2c873f979d9449e67b2672a",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Miller Mobile Veterinary Services & Animal Hospital",
+      "qb_customer": "Miller Mobile Veterinary Services & Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 4228.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "013c68b8f75b6247145447152e19f67241e792dac1aa015a65b0d66d2e456bf6",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "On Point Animal Hospital",
+      "qb_customer": "On Point Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 3393.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "d817be55464dad3ad3cd8b6371da2e723b5a67afb24c75f967e87099ee1b0ce5",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Reata Veterinary Hospital",
+      "qb_customer": "Reata Veterinary Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 3533.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "5fcdfb7827eda1ae59bef66aa891fc580d22a4b7db30b1dbe84c1d3da247f19a",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Ridgeview Animal Clinic",
+      "qb_customer": "Ridgeview Animal Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 4193.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "9cb83d12d46148356fda4556376d3ac66f17d2854ee832b9d00212238bc52469",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "St. Michael Veterinary Clinic",
+      "qb_customer": "St. Michael Veterinary Clinic",
+      "payment_date": "11/30/2026",
+      "amount": 1948.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "183c07726ceb00ce14d9bcc7fdf0f964df2679cd9f691d5b8a062974ad7069cb",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "State Line Animal Hospital",
+      "qb_customer": "State Line Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 2558.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "a3b8b13252ffa60b1eff924327d30796f1399631750c7ece08a616cc093facc3",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "TLC Pet Hospital NM",
+      "qb_customer": "TLC Pet Hospital NM",
+      "payment_date": "11/30/2026",
+      "amount": 1408.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "b4f3b6c968271b81cbaf63426d68097ec7b4ee3c79505f3fb880c3de1f2dc7f6",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Trinity Pet Hospital",
+      "qb_customer": "Trinity Pet Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 2758.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "0f0182622264197f7b0e9db432be2372ef1227d03fd635de96d2b9291e0144b9",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "TVC - Kindness Small Animal Hospital - TX",
+      "qb_customer": "TVC - Kindness Small Animal Hospital - TX",
+      "payment_date": "11/30/2026",
+      "amount": 5175.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "848cc720c2fb8157a2a24847d82e000d22c22fea32c53ed1ada84d77fc98829d",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "Waldorf Emergency Care",
+      "qb_customer": "Waldorf Emergency Care",
+      "payment_date": "11/30/2026",
+      "amount": 5700.0,
+      "recorded_at": "2026-12-01T20:02:55"
+    },
+    {
+      "fingerprint": "5c37b7de35417502d5c49bc97259f0d63ff041cb4072989f56e16e1c4e3a8040",
+      "company": "INTERNAL",
+      "kind": "unused_invoice",
+      "contract": "West Charleston Animal Hospital",
+      "qb_customer": "West Charleston Animal Hospital",
+      "payment_date": "11/30/2026",
+      "amount": 3218.0,
+      "recorded_at": "2026-12-01T20:02:55"
     }
   ]
 }
