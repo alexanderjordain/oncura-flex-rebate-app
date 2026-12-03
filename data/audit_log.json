@@ -3456,6 +3456,51 @@
       ],
       "note": "30 new payment(s) recorded; 0 already in ledger",
       "entry_hash": "61c2e2bc1e0efcdee44ee2c78b9c63ae3782b856fc25fdf7d82bca0f0951999e"
+    },
+    {
+      "id": "812185da-dd68-4b67-b393-c857b6b0b2d2",
+      "timestamp": "2026-12-03T15:27:30",
+      "cycle_type": "rebate_report",
+      "approver": "AJ",
+      "year": 2026,
+      "month": 11,
+      "params": {
+        "months": [
+          "2026-11"
+        ],
+        "period_label": "November 2026",
+        "buckets": [
+          "NewLane Financed",
+          "Self-Financed",
+          "OnePlace Capital"
+        ],
+        "n_clinics": 84,
+        "per_bucket_totals": {
+          "NewLane Financed": 522.3,
+          "Self-Financed": 585.35,
+          "OnePlace Capital": 1997.5
+        },
+        "grand_total": 3105.15,
+        "fuzzy_match_decisions": {
+          "confirmed": 0,
+          "rejected": 0
+        }
+      },
+      "source_file": {
+        "name": "export_grid_23283a34-e398-48eb-ae84-c8d4a9df4cfc.xls",
+        "sha256": "d410c4ad57916687735c5e88b1ff912e2ddfe904bf67313cf31d2ad5bc3461a4",
+        "size_bytes": 788480
+      },
+      "outputs": [
+        {
+          "name": "Rebates_Nov_2026.xlsx",
+          "sha256": "0a5653e98e3693706ccbd4ae5bcaa66adf91d7b27cdc6781df05fa67a8346799",
+          "row_count": 84,
+          "total": 3105.15
+        }
+      ],
+      "note": "Rebate cycle for November 2026",
+      "entry_hash": "bc7eecf1b2a4a9b3c2d6cb86012f1b15707138d2ac996dc47d786d48e97eaac9"
     }
   ]
 }
