@@ -3425,6 +3425,37 @@
       ],
       "note": "Direct-bill overages billed for November 2000",
       "entry_hash": "16706fde68db554ddbcdfa31533802725d5c27e86c36dff321a5ca5284c876b3"
+    },
+    {
+      "id": "ebdf304f-6500-4536-ba10-bf7ae6e08f2a",
+      "timestamp": "2026-12-03T15:06:26",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "KV",
+      "year": 2026,
+      "month": 12,
+      "params": {
+        "company": "GreatAmerica",
+        "payment_date": "2026-12-02",
+        "applies_to": "",
+        "invoice_date": "2026-12-02",
+        "start_invoice_no": 50000,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "Remittance Detail Downloadable (4).csv",
+        "sha256": "220739537764ae9b032f80dd667d247ba264391e5e45f57a63fb4e3de087886e",
+        "size_bytes": 6492
+      },
+      "outputs": [
+        {
+          "name": "flex_payments",
+          "sha256": "428a848fcd7f2fba5fc4a1ca194ea8c661eb54006533905c1c02b8cf4cfe0683",
+          "row_count": 30,
+          "total": 27126.1
+        }
+      ],
+      "note": "30 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "61c2e2bc1e0efcdee44ee2c78b9c63ae3782b856fc25fdf7d82bca0f0951999e"
     }
   ]
 }
