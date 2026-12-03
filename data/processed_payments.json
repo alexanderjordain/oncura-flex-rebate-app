@@ -495,6 +495,14 @@
       "uploaded_at": "2026-12-01T19:50:31",
       "row_count": 4,
       "note": "Stage 1 / GreatAmerica / pay_date=2026-11-24"
+    },
+    {
+      "sha256": "220739537764ae9b032f80dd667d247ba264391e5e45f57a63fb4e3de087886e",
+      "filename": "Remittance Detail Downloadable (4).csv",
+      "company": "GreatAmerica",
+      "uploaded_at": "2026-12-03T15:06:24",
+      "row_count": 30,
+      "note": "Stage 1 / GreatAmerica / pay_date=2026-12-02"
     }
   ],
   "payments": [
@@ -17707,6 +17715,306 @@
       "payment_date": "2026-11-01",
       "amount": 32.0,
       "recorded_at": "2026-12-01T20:47:37"
+    },
+    {
+      "fingerprint": "8eb5ff73520160ec00b6c5e3f0a6752f0d2dda07a784b81e601584423a3ca98d",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "42996258",
+      "qb_customer": "Roseville Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "7afe6b27aefc81c744aa69f2cb81f5b90eb2963f7fdf4a8e98a5245a74d962f5",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43253351",
+      "qb_customer": "Northwest Pet Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 804.56,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "cc0790f5e9d2b8b1aa8c70e267fa0d36668547f98c38c496c188c0eb81a584d0",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43253582",
+      "qb_customer": "Roseville Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "d5e6687cb78f4d8468e6336487e4493e6f1fc2948d705da7830e7368bd07495e",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43495761",
+      "qb_customer": "Clinica Veterinaria Acuario",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "e9d9d8983a34b200716ec51f2b9d3547ffb71a0f7a08f1ede8757a16083b4c2a",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43496201",
+      "qb_customer": "Clark Veterinary Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "9a098d6265e237476a75d5c0f28ac8cb0b057a8c70f9e7d4c72d83b52cb33715",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43499180",
+      "qb_customer": "SVP Lynn Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "fcc0a5c483e6f2d157f06e15dbb8bea765fe91e693aae164596b80e7d7b1fdde",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43499417",
+      "qb_customer": "TVC - Harborside Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 928.64,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "4a2aeb0a92bea10cf54b1af5956069bbe2caeac8d2d1253e367184cefb18e4e3",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43499552",
+      "qb_customer": "Delmar Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 794.29,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "c65a7a9d599b0277954448a60a0452eb218b4fdb86cf23c08982137ac4ba07d0",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43502517",
+      "qb_customer": "State Line Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 896.98,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "7387f49cbcfce4f16d6619c59264987dc2b7d4bc90fcede69123275d4746659a",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43502684",
+      "qb_customer": "TLC Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 896.98,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "b05b59e75efa93b8f0e1f87eeb2cdbdac0431eeb2b17cbe3ad9486425824b8dc",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503242",
+      "qb_customer": "Mohnacky Animal Hospital of Carlsbad",
+      "payment_date": "2026-12-02",
+      "amount": 1000.69,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "91e42ea2e8255e007a637bb5b2b02d51bcaf4871f6b8a239f82d42918835712b",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503253",
+      "qb_customer": "West Charleston Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 1235.08,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "956a57f87db54f6e319f42b58ca819edf959a8cc85a8e7c19d12c016d62bc4a0",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503269",
+      "qb_customer": "Crossroads Animal Hospital TX",
+      "payment_date": "2026-12-02",
+      "amount": 939.08,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "c31a1c69688953c0e19c307f96e0f828781cf1dba1d94e23ec3c9f21a9be58ef",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503294",
+      "qb_customer": "CityVet Preston Forest",
+      "payment_date": "2026-12-02",
+      "amount": 784.1,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "1a076e650e7b6671b4cb7880289631df1fa59b5466f376ec8e65dd5d4d7b627c",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503319",
+      "qb_customer": "CityVet Whiterock",
+      "payment_date": "2026-12-02",
+      "amount": 621.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "ad5946af96eaeef30839d3c974e2ecd3f613652aa17a69b6552879c20773b263",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503375",
+      "qb_customer": "Hospital Veterinario Condado",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "e6cabfbdeafe1364e08fa7b6ca3587ee6019c6c622fb858d36243dad83b354c2",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503376",
+      "qb_customer": "Clinica Veterinaria Gardenville",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "8223baed92ff3178b50e4f3bc8dfc083513bcecaf99b4d179a155edd8568e1ce",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503377",
+      "qb_customer": "Northwest Animal Hospital - Grapevine",
+      "payment_date": "2026-12-02",
+      "amount": 928.64,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "f8b50cc43a61aed96692bf38a167c52c6229637573d4a7bef8227cd2330c0308",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503385",
+      "qb_customer": "TVC- Berkley Pet Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "6b6278eb366c9ad24e5c6a19236175eca1e61b368672c5e54df57293fa009b52",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503395",
+      "qb_customer": "Clinica Veterinaria Diaz Umpierre",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "a2a07449dd8d9773674eac6b983fd226911b17fbfb451235025225ace537463a",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503396",
+      "qb_customer": "Doctor Pet Puerto Nuevo",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "84ecc3815486005100a7fe08f1230817698bafbdadc2fe4a8399556387cf477a",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503431",
+      "qb_customer": "The Animal Hospital of Telluride",
+      "payment_date": "2026-12-02",
+      "amount": 896.98,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "efa27f949c8c8d039c94db55108b15af115c51d87090dbfeedc2f1ff6c689dae",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503445",
+      "qb_customer": "Riverdale Integrative Veterinary Care",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "75512f491b6ea06898d08987d75226264f3f847ba51a59f705ffb79488d4d38a",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503492",
+      "qb_customer": "Cedar Veterinary Clinic",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "5ed66d2c5945058b7ed5bcd4e1219d65d124d8305bd9f055d36bc0b50a2a5158",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503496",
+      "qb_customer": "Northwest Pet Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 804.56,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "c7537af05fadc9c05f382294b7c7cf39a707ac82c42700c8ad6cb938a15b80f1",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503538",
+      "qb_customer": "Orchard Lake Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 896.98,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "5a88c6cc00838961ede1edbf49caf9df4869d0372d7a2187730680636b9b1bc0",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503550",
+      "qb_customer": "St. Michael Veterinary Clinic",
+      "payment_date": "2026-12-02",
+      "amount": 870.14,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "b916ba7487f6f8f7537c830b958e7460ed7a1ad8ff2c4feb753203b994561e9d",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503566",
+      "qb_customer": "La Canada Pet Clinic",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "f5ae37155c03aeae2c499ccf3124ff3bd88bb6ded2cdae40b87b7327688105dd",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503574",
+      "qb_customer": "Ridgeview Animal Clinic",
+      "payment_date": "2026-12-02",
+      "amount": 920.8,
+      "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "76a8710f313fc2abc2cebe9fddc08e02c4ca94fadd67a4d30a91a6d85784bdf5",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503583",
+      "qb_customer": "Roseville Animal Hospital",
+      "payment_date": "2026-12-02",
+      "amount": 921.84,
+      "recorded_at": "2026-12-03T15:06:24"
     }
   ]
 }
