@@ -3501,6 +3501,37 @@
       ],
       "note": "Rebate cycle for November 2026",
       "entry_hash": "bc7eecf1b2a4a9b3c2d6cb86012f1b15707138d2ac996dc47d786d48e97eaac9"
+    },
+    {
+      "id": "78dbd8e6-9a29-45c9-a129-9c8092c9d400",
+      "timestamp": "2026-12-10T17:37:54",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "KV",
+      "year": 2026,
+      "month": 12,
+      "params": {
+        "company": "GreatAmerica",
+        "payment_date": "2026-12-09",
+        "applies_to": "",
+        "invoice_date": "2026-12-09",
+        "start_invoice_no": 50000,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "Remittance Detail Downloadable (5).csv",
+        "sha256": "bd20f145bdd25ddc0d6ec79fbea9142718364d27d0b3818ede55c01fb895215e",
+        "size_bytes": 1142
+      },
+      "outputs": [
+        {
+          "name": "flex_payments",
+          "sha256": "d1dc76af0bb447b08bd37b298aba5ee2fc54df612ccd6006c1788bbf4e1a93e3",
+          "row_count": 5,
+          "total": 4622.43
+        }
+      ],
+      "note": "5 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "bf5460d382b64acb039f969a09f1cf89a298429803c685514ac12d2fb69695d2"
     }
   ]
 }
