@@ -503,6 +503,14 @@
       "uploaded_at": "2026-12-03T15:06:24",
       "row_count": 30,
       "note": "Stage 1 / GreatAmerica / pay_date=2026-12-02"
+    },
+    {
+      "sha256": "bd20f145bdd25ddc0d6ec79fbea9142718364d27d0b3818ede55c01fb895215e",
+      "filename": "Remittance Detail Downloadable (5).csv",
+      "company": "GreatAmerica",
+      "uploaded_at": "2026-12-10T17:37:52",
+      "row_count": 5,
+      "note": "Stage 1 / GreatAmerica / pay_date=2026-12-09"
     }
   ],
   "payments": [
@@ -18015,6 +18023,56 @@
       "payment_date": "2026-12-02",
       "amount": 921.84,
       "recorded_at": "2026-12-03T15:06:24"
+    },
+    {
+      "fingerprint": "a455a4dcd6450e81fb8f3ebddb1f6759c19fc8a9e95ddc5861aea185d88f531d",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43498731",
+      "qb_customer": "TVC - Foster Veterinary Clinic",
+      "payment_date": "2026-12-09",
+      "amount": 921.84,
+      "recorded_at": "2026-12-10T17:37:52"
+    },
+    {
+      "fingerprint": "b7fe4d0c3889e339dce064deb42b6134ee7be63d7d2256060b621e0538bb4e78",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503278",
+      "qb_customer": "Woodland Veterinary Clinic - CO",
+      "payment_date": "2026-12-09",
+      "amount": 935.08,
+      "recorded_at": "2026-12-10T17:37:52"
+    },
+    {
+      "fingerprint": "c86d56152c50cfc44bc3615a27a8c81fc916e052c4f4be1353ad3aa9173578c8",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503447",
+      "qb_customer": "River Trail Animal Hospital - Tulsa",
+      "payment_date": "2026-12-09",
+      "amount": 921.84,
+      "recorded_at": "2026-12-10T17:37:52"
+    },
+    {
+      "fingerprint": "e394f6a1b2b51fcab02ef31ed2146ff8b1224cbce2618330101a80bed166168f",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503447",
+      "qb_customer": "River Trail Animal Hospital - Memorial",
+      "payment_date": "2026-12-09",
+      "amount": 921.83,
+      "recorded_at": "2026-12-10T17:37:52"
+    },
+    {
+      "fingerprint": "c5963033c56c1095e8649be8edaf51414adf3625b89fecce1c6c08d26c63bd17",
+      "company": "GreatAmerica",
+      "kind": "flex",
+      "contract": "43503487",
+      "qb_customer": "Riverlin Animal Hospital",
+      "payment_date": "2026-12-09",
+      "amount": 921.84,
+      "recorded_at": "2026-12-10T17:37:52"
     }
   ]
 }
