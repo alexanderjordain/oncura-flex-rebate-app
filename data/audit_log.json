@@ -3532,6 +3532,37 @@
       ],
       "note": "5 new payment(s) recorded; 0 already in ledger",
       "entry_hash": "bf5460d382b64acb039f969a09f1cf89a298429803c685514ac12d2fb69695d2"
+    },
+    {
+      "id": "c83f07bb-7808-493b-b52e-090d8761ca20",
+      "timestamp": "2026-12-10T19:14:24",
+      "cycle_type": "stage1_finance_payment",
+      "approver": "KV",
+      "year": 2026,
+      "month": 12,
+      "params": {
+        "company": "NewLane",
+        "payment_date": "2026-12-08",
+        "applies_to": "2026-11",
+        "invoice_date": "2026-12-08",
+        "start_invoice_no": 50000,
+        "skipped_already_seen": 0
+      },
+      "source_file": {
+        "name": "NewLane_FlexPayments_2026-12-08.xlsx",
+        "sha256": "3adc77fea5da26f87b9cbc8ffee90dc3cf7b03bf890ad45e72270a0ae17bbd26",
+        "size_bytes": 5209
+      },
+      "outputs": [
+        {
+          "name": "flex_payments",
+          "sha256": "7c446420cf02517e9357ba2b87fcb3d844734e2465950c24d697f21c12779560",
+          "row_count": 1,
+          "total": 799.05
+        }
+      ],
+      "note": "1 new payment(s) recorded; 0 already in ledger",
+      "entry_hash": "ceeae5e34580e69964564d6857fbe456fd9c6d7a5ddbc9eb083727699525f4cc"
     }
   ]
 }
