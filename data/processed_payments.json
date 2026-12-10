@@ -511,6 +511,14 @@
       "uploaded_at": "2026-12-10T17:37:52",
       "row_count": 5,
       "note": "Stage 1 / GreatAmerica / pay_date=2026-12-09"
+    },
+    {
+      "sha256": "3adc77fea5da26f87b9cbc8ffee90dc3cf7b03bf890ad45e72270a0ae17bbd26",
+      "filename": "NewLane_FlexPayments_2026-12-08.xlsx",
+      "company": "NewLane",
+      "uploaded_at": "2026-12-10T19:14:22",
+      "row_count": 1,
+      "note": "Stage 1 / NewLane / pay_date=2026-12-08"
     }
   ],
   "payments": [
@@ -18073,6 +18081,17 @@
       "payment_date": "2026-12-09",
       "amount": 921.84,
       "recorded_at": "2026-12-10T17:37:52"
+    },
+    {
+      "fingerprint": "507f4d8a8c37b0cb3b156eb239ce0256280b7c193ce29f18ec6133238696a793",
+      "company": "NewLane",
+      "kind": "flex",
+      "contract": "APP0000107553",
+      "qb_customer": "Pine Tree Veterinary Hospital",
+      "payment_date": "2026-12-08",
+      "applies_to": "2026-11",
+      "amount": 799.05,
+      "recorded_at": "2026-12-10T19:14:22"
     }
   ]
 }
