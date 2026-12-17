@@ -49,7 +49,9 @@ DEFAULT_TO = [
     "John Paul Amberger <jpamberger@oncurapartners.com>",
     "Mariah Delgado <mariah@oncurapartners.com>",
     "Rosie Haro <rharo@oncurapartners.com>",
+    "Sandra Paris <sparis@oncurapartners.com>",
     "Sarah Ervin <servin@oncurapartners.com>",
+    "Stephanie Mendoza <smendoza@oncurapartners.com>",
 ]
 DEFAULT_CC = ["Melissa Colpitts <mcolpitts@oncurapartners.com>"]
 DEFAULT_FROM = "Alexander Jordain <ajordain@oncurapartners.com>"

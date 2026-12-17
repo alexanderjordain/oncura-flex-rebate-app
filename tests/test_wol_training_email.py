@@ -8,8 +8,10 @@ from core import wol_training_email as wol
 def test_recipients_hardcoded_defaults():
     to = wol.recipients("to")
     cc = wol.recipients("cc")
-    assert len(to) == 5 and len(cc) == 1
+    assert len(to) == 7 and len(cc) == 1
     assert to[0] == "Carla Erickson <carla@oncurapartners.com>"
+    assert "Sandra Paris <sparis@oncurapartners.com>" in to
+    assert "Stephanie Mendoza <smendoza@oncurapartners.com>" in to
     assert cc[0] == "Melissa Colpitts <mcolpitts@oncurapartners.com>"
     assert all(r.count("<") == 1 and r.endswith(">") for r in to + cc)
 
