@@ -40,10 +40,13 @@ _EAST = ZoneInfo("America/New_York")
 
 SUBJECT = "Weekly Submissions Goals Update"
 
-# ── Monthly submission goals (the 2026 Push Growth schedule) ────────────────────
+# ── Monthly submission goals ─────────────────────────────────────────────────────
 # Abdominal + Cardiac (Echo) only. Keyed (year, month) so a new year is a drop-in
-# addition, not an edit. Full-year sums: abdominal 22,782; cardiac 13,233. UPDATE
-# yearly with the new schedule (a missing month raises rather than guessing).
+# addition, not an edit. Full-year sums: 2026 abdominal 22,782 / cardiac 13,233;
+# 2027 abdominal 28,744 / cardiac 13,292 (the 2027 planning-table totals read 28,743
+# / 13,293 - a +-1 rounding artifact of its rounded per-month figures; the monthly
+# goals below are authoritative). UPDATE yearly with the new schedule (a missing
+# month raises rather than guessing).
 GOAL_SCHEDULE: dict[tuple[int, int], dict[str, int]] = {
     (2026, 1):  {"abdominal": 1575, "cardiac": 840},
     (2026, 2):  {"abdominal": 1600, "cardiac": 900},
@@ -57,6 +60,18 @@ GOAL_SCHEDULE: dict[tuple[int, int], dict[str, int]] = {
     (2026, 10): {"abdominal": 2148, "cardiac": 1264},
     (2026, 11): {"abdominal": 1892, "cardiac": 1113},
     (2026, 12): {"abdominal": 2032, "cardiac": 1155},
+    (2027, 1):  {"abdominal": 1854, "cardiac": 843},
+    (2027, 2):  {"abdominal": 1928, "cardiac": 880},
+    (2027, 3):  {"abdominal": 2303, "cardiac": 1054},
+    (2027, 4):  {"abdominal": 2284, "cardiac": 1049},
+    (2027, 5):  {"abdominal": 2151, "cardiac": 991},
+    (2027, 6):  {"abdominal": 2448, "cardiac": 1130},
+    (2027, 7):  {"abdominal": 2414, "cardiac": 1118},
+    (2027, 8):  {"abdominal": 2611, "cardiac": 1212},
+    (2027, 9):  {"abdominal": 2570, "cardiac": 1195},
+    (2027, 10): {"abdominal": 2648, "cardiac": 1234},
+    (2027, 11): {"abdominal": 2596, "cardiac": 1212},
+    (2027, 12): {"abdominal": 2937, "cardiac": 1374},
 }
 
 MODS = [("abdominal", "Abdominal"), ("cardiac", "Cardiac")]
@@ -65,6 +80,10 @@ MODS = [("abdominal", "Abdominal"), ("cardiac", "Cardiac")]
 _NEG = "#b23a3a"
 _POS = "#1b6e3a"
 _TOTAL_BG = "#eef3f5"
+# Percent to Goal is the headline metric - band its column so it reads at a glance.
+_PCT_HEAD_BG = "#33606d"   # deeper teal: the Percent to Goal header pops from the other headers
+_PCT_TX = "#ffffff"        # white header text on the deeper teal
+_PCT_BG = "#d8e9ee"        # light teal tint filling the Percent to Goal body cells
 
 # ── Turnaround service clock (DEFINITIVE: the Specialist Console) ─────────────────
 # Turnaround is measured exactly as the Specialist Comp Console computes it (oncura-comp-app,
@@ -389,20 +408,25 @@ def _slapct(p) -> str:
     return f"{p * 100:.1f}%" if p is not None else "-"
 
 
+def _pct(act, goal) -> str:
+    """Actual to date as a share of the full-period goal, to one decimal (dash if no goal)."""
+    return f"{act / goal * 100:.1f}%" if goal else "-"
+
+
 # Rebuilt 2026-12-08 from scratch. Every cell carries BOTH the HTML `align` attribute and the
 # CSS `text-align` so Outlook's Word engine (which ignores CSS alignment on <td>) and web/mobile
 # clients agree. Headers and all data columns are centered; the first body column (row labels)
 # is left. NCOL below drives the title-band colspan - it MUST equal the number of columns (the
 # old code hardcoded 7 after two columns were added, leaving every table ragged).
-_NCOL = 9
+_NCOL = 8
 _CELL_CSS = (f"padding:6px 11px;white-space:nowrap;border:1px solid {_BORDER};"
              f"{_FONT};font-size:11px")
 
 
-def _hcell(text: str) -> str:
-    """Header cell - centered, bold, teal fill."""
-    return (f'<td align="center" valign="middle" bgcolor="{_HEAD_BG}" '
-            f'style="background-color:{_HEAD_BG};color:{_HEAD_TX};font-weight:700;'
+def _hcell(text: str, bg: str = _HEAD_BG, tx: str = _HEAD_TX) -> str:
+    """Header cell - centered, bold, teal fill (bg/tx overridable to accent one column)."""
+    return (f'<td align="center" valign="middle" bgcolor="{bg}" '
+            f'style="background-color:{bg};color:{tx};font-weight:700;'
             f'text-align:center;{_CELL_CSS}">{text}</td>')
 
 
@@ -417,24 +441,25 @@ def _dcell(text, align: str, color: str, bold: bool, bg: str | None) -> str:
 
 
 def _table(title: str, subtitle: str, goal_header: str, rows, done: int, total: int) -> str:
-    cols = ["Modality", "Actual to Date", "Goal to Date", "+/-", "Actual / Day",
-            "Goal / Day", goal_header, "Median Turnaround", f"% under {int(SLA_HOURS)}h"]
+    cols = ["Modality", "Actual to Date", goal_header, "Percent to Goal", "Actual / Day",
+            "Goal / Day", "Median Turnaround", f"% under {int(SLA_HOURS)}h"]
     assert len(cols) == _NCOL, f"{len(cols)} columns but _NCOL={_NCOL}"
-    head = "<tr>" + "".join(_hcell(_html.escape(c)) for c in cols) + "</tr>"
+    head = "<tr>" + "".join(
+        _hcell(_html.escape(c), _PCT_HEAD_BG, _PCT_TX) if c == "Percent to Goal"
+        else _hcell(_html.escape(c)) for c in cols) + "</tr>"
     body = ""
     for i, (label, act, tgt, var, goal, tat, sla) in enumerate(rows):
         is_total = (i == len(rows) - 1)
         rb = _TOTAL_BG if is_total else None
         base = _LBL_TX if is_total else _TX
-        vcolor = _NEG if var < 0 else _POS
         cells = [
             _dcell(_html.escape(label), "left", _LBL_TX, True, rb),
             _dcell(_num(act), "center", base, is_total, rb),
-            _dcell(_num(tgt), "center", base, is_total, rb),
-            _dcell(_signed(var), "center", vcolor, True, rb),
+            _dcell(_num(goal), "center", base, is_total, rb),
+            # Percent to Goal - banded teal + bold in every row so the column stands out.
+            _dcell(_pct(act, goal), "center", _LBL_TX, True, _PCT_BG),
             _dcell(_rate(act, done), "center", base, is_total, rb),
             _dcell(_rate(goal, total), "center", base, is_total, rb),
-            _dcell(_num(goal), "center", base, is_total, rb),
             _dcell(_tat(tat), "center", base, is_total, rb),
             _dcell(_slapct(sla), "center", base, is_total, rb),
         ]
@@ -463,10 +488,10 @@ def render_email(as_of: dt.date, actuals: dict) -> tuple[str, str, str]:
         '<p style="font-family:Calibri,Arial,sans-serif;font-size:11px;color:#6b7580;'
         'margin:18px 0 0;line-height:1.5">'
         "Counts are abdominal and cardiac cases finalized in the period - a case counts in the month "
-        "and year its read was finalized (radiology tracked separately). Goal to Date is where the goal "
-        "pace puts us through the last completed working day: the month or year goal spread evenly across "
-        "the period's working days. Actual / Day is the average finalized reads per working day so far; "
-        "Goal / Day is the steady daily pace the full goal requires. Median Turnaround is the median time "
+        "and year its read was finalized (radiology tracked separately). Percent to Goal is actual to "
+        "date as a share of the full-month (or full-year) goal. Actual / Day is the average finalized "
+        "reads per working day so far; Goal / Day is the steady daily pace the full goal requires. "
+        "Median Turnaround is the median time "
         f"from submission to finalized read, and % under {int(SLA_HOURS)}h is the share within the "
         f"{int(SLA_HOURS)}-hour service level - both measured in business hours (Monday to Friday, 8am to "
         "6pm Central) over those finalized cases. Working days exclude weekends and company holidays. "
@@ -510,8 +535,8 @@ def render_monthly(as_of: dt.date, actuals: dict) -> tuple[str, str, str]:
         '<p style="font-family:Calibri,Arial,sans-serif;font-size:11px;color:#6b7580;'
         'margin:18px 0 0;line-height:1.5">'
         "Counts are abdominal and cardiac cases finalized in the period - a case counts in the month "
-        "and year its read was finalized (radiology tracked separately). Goal to Date is the goal pace "
-        "through the period: the month or year goal spread evenly across the period's working days. "
+        "and year its read was finalized (radiology tracked separately). Percent to Goal is actual as a "
+        "share of the full-month (or full-year) goal. "
         "Actual / Day is the average finalized reads per working day; Goal / Day is the steady daily pace "
         "the full goal requires. Median Turnaround is the median time from submission to finalized read, "
         f"and % under {int(SLA_HOURS)}h is the share within the {int(SLA_HOURS)}-hour service level - both "

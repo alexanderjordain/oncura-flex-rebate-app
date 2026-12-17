@@ -69,8 +69,10 @@ def test_year_working_days_for_per_day_pace():
 
 
 def test_missing_year_schedule_raises_not_guesses():
+    # A year with no schedule must raise, never silently guess a goal. Pinned to a far
+    # sentinel year so adding each real year's schedule doesn't retire the guard.
     with pytest.raises(KeyError):
-        sg.compute(dt.date(2027, 1, 1), NOV_ACTUALS)   # 2027 schedule not loaded yet
+        sg.compute(dt.date(2099, 1, 1), NOV_ACTUALS)   # no 2099 schedule will ever be loaded
 
 
 def test_count_actuals_definition():
@@ -174,8 +176,9 @@ def test_render_is_dynamic_and_well_formed():
     assert "through Friday 11/20" in html
     assert "15 of 19 working days done, 4 left" in html
     assert "November" in html and "2026 Year to Date" in html
-    assert "Goal to Date" in html and "Full-Month Goal" in html and sg._HEAD_BG in html
-    assert ">1,494<" in html and ">-163<" in html          # month target + variance
+    assert "Percent to Goal" in html and "Full-Month Goal" in html and sg._HEAD_BG in html
+    assert "Goal to Date" not in html and "+/-" not in html  # old pacing columns removed
+    assert ">70.3%<" in html and ">1,892<" in html          # month percent-to-goal (1331/1892) + full-month goal
     # Per-day pace: month abdominal 1331/15 = 88.7 actual vs 1892/19 = 99.6 goal.
     assert "Actual / Day" in html and "Goal / Day" in html
     assert ">88.7<" in html and ">99.6<" in html
