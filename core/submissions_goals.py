@@ -43,10 +43,12 @@ SUBJECT = "Weekly Submissions Goals Update"
 # ── Monthly submission goals ─────────────────────────────────────────────────────
 # Abdominal + Cardiac (Echo) only. Keyed (year, month) so a new year is a drop-in
 # addition, not an edit. Full-year sums: 2026 abdominal 22,782 / cardiac 13,233;
-# 2027 abdominal 28,744 / cardiac 13,292 (the 2027 planning-table totals read 28,743
-# / 13,293 - a +-1 rounding artifact of its rounded per-month figures; the monthly
-# goals below are authoritative). UPDATE yearly with the new schedule (a missing
-# month raises rather than guessing).
+# 2027 abdominal 28,610 / cardiac 13,231. The 2027 monthly numbers are the employee
+# TARGET figures from "Oncura Submission Growth Plan Targets 2027 updated.xlsx" (tab
+# "2027 Monthly Targets"), shaped by each month's historical busy/slow pace (not a
+# straight-line ramp) and summing exactly to the annual totals - they SUPERSEDE the
+# earlier Growth-Plan ramp (28,744 / 13,292). UPDATE yearly with the new schedule
+# (a missing month raises rather than guessing).
 GOAL_SCHEDULE: dict[tuple[int, int], dict[str, int]] = {
     (2026, 1):  {"abdominal": 1575, "cardiac": 840},
     (2026, 2):  {"abdominal": 1600, "cardiac": 900},
@@ -60,18 +62,18 @@ GOAL_SCHEDULE: dict[tuple[int, int], dict[str, int]] = {
     (2026, 10): {"abdominal": 2148, "cardiac": 1264},
     (2026, 11): {"abdominal": 1892, "cardiac": 1113},
     (2026, 12): {"abdominal": 2032, "cardiac": 1155},
-    (2027, 1):  {"abdominal": 1854, "cardiac": 843},
-    (2027, 2):  {"abdominal": 1928, "cardiac": 880},
-    (2027, 3):  {"abdominal": 2303, "cardiac": 1054},
-    (2027, 4):  {"abdominal": 2284, "cardiac": 1049},
-    (2027, 5):  {"abdominal": 2151, "cardiac": 991},
-    (2027, 6):  {"abdominal": 2448, "cardiac": 1130},
-    (2027, 7):  {"abdominal": 2414, "cardiac": 1118},
-    (2027, 8):  {"abdominal": 2611, "cardiac": 1212},
-    (2027, 9):  {"abdominal": 2570, "cardiac": 1195},
-    (2027, 10): {"abdominal": 2648, "cardiac": 1234},
-    (2027, 11): {"abdominal": 2596, "cardiac": 1212},
-    (2027, 12): {"abdominal": 2937, "cardiac": 1374},
+    (2027, 1):  {"abdominal": 2224, "cardiac": 1059},
+    (2027, 2):  {"abdominal": 2269, "cardiac": 1048},
+    (2027, 3):  {"abdominal": 2702, "cardiac": 1153},
+    (2027, 4):  {"abdominal": 2523, "cardiac": 1186},
+    (2027, 5):  {"abdominal": 2252, "cardiac": 1045},
+    (2027, 6):  {"abdominal": 2470, "cardiac": 1176},
+    (2027, 7):  {"abdominal": 2322, "cardiac": 1100},
+    (2027, 8):  {"abdominal": 2505, "cardiac": 1139},
+    (2027, 9):  {"abdominal": 2422, "cardiac": 1105},
+    (2027, 10): {"abdominal": 2335, "cardiac": 1139},
+    (2027, 11): {"abdominal": 2323, "cardiac": 1020},
+    (2027, 12): {"abdominal": 2263, "cardiac": 1061},
 }
 
 MODS = [("abdominal", "Abdominal"), ("cardiac", "Cardiac")]
