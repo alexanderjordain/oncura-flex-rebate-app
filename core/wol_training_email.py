@@ -48,7 +48,6 @@ DEFAULT_TO = [
     "Carla Erickson <carla@oncurapartners.com>",
     "John Paul Amberger <jpamberger@oncurapartners.com>",
     "Mariah Delgado <mariah@oncurapartners.com>",
-    "Rosie Haro <rharo@oncurapartners.com>",
     "Sandra Paris <sparis@oncurapartners.com>",
     "Sarah Ervin <servin@oncurapartners.com>",
     "Stephanie Mendoza <smendoza@oncurapartners.com>",
