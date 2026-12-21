@@ -11,8 +11,10 @@ from __future__ import annotations
 
 import calendar
 import collections
+import copy
 import datetime as dt
 import html as _html
+import os
 import statistics
 
 import streamlit as st
@@ -123,7 +125,9 @@ HOLIDAYS = {
     dt.date(2027, 11, 25),  # Thanksgiving
     dt.date(2027, 11, 26),  # Day after Thanksgiving
     dt.date(2027, 12, 24),  # Christmas Day observed + Christmas Eve (12/25/27 is a Saturday)
-    dt.date(2027, 12, 31),  # New Year's Day 2028 observed (1/1/28 is a Saturday) - confirm w/ HR
+    # NOTE: 2027-12-31 (NY 2028 observed) intentionally OMITTED - Alexander's 2027 planning
+    # calendar treats it as a working day (Dec 2027 = 22 workdays, 2027 = 254). Company is
+    # OPEN 12/31/2027. This is the authoritative working-day basis for all bots.
 }
 
 
@@ -208,6 +212,49 @@ def build_counts(pull_start_iso: str, pull_end_iso: str) -> dict:
             daily[d.isoformat()][son] += 1
     return {"weekly": {k: dict(v) for k, v in weekly.items()},
             "daily": {k: dict(v) for k, v in daily.items()}}
+
+
+# ── Non-submitter assist credit (bill-verified, attributed via Calendly) ─────────
+# Clinics that stopped submitting consults (e.g. removed Oncura from their DICOM) still
+# bill each assist as an OPD invoice line with no linked Consult, so build_counts above
+# never sees them and the sonographer gets no credit. core.nonsubmitter_assists pulls
+# those billed assists and recovers the sonographer from Calendly (clinic ID + patient +
+# appointment date -> event host). We fold the result into the FinalizedDate counts here.
+#
+# Gated on ASSIST_NONSUBMITTER so the LIVE report keeps sending consult-only until the
+# Calendly token + attribution cache are provisioned on the runner and this is turned on.
+# Any failure (no token, Calendly down, OPD hiccup) is swallowed: the report always sends.
+
+def nonsubmitter_enabled() -> bool:
+    return os.environ.get("ASSIST_NONSUBMITTER", "").strip().lower() not in (
+        "", "0", "false", "no", "off")
+
+
+def _merge_nonsubmitter(counts: dict, pull_start: dt.date, today: dt.date) -> dict | None:
+    """Fold bill-verified non-submitter assists into `counts` (mutated in place; pass a copy,
+    not the cached build_counts object). Returns the diagnostics dict
+    {attributed, unmatched, untracked, cache} or None if disabled / it failed."""
+    if not nonsubmitter_enabled():
+        return None
+    try:
+        from . import nonsubmitter_assists as nsa
+        cache_path = os.environ.get("ASSIST_ATTRIB_CACHE")
+        cache = nsa.load_cache(cache_path)
+        res = nsa.nonsubmitter_counts(
+            pull_start, today + dt.timedelta(days=1), tracked=_ASSIST, cache=cache)
+        nsa.merge_into(counts, res)
+        nsa.save_cache(res.get("cache", cache), cache_path)
+        n = len(res.get("attributed", []))
+        if n or res.get("unmatched") or res.get("untracked"):
+            import sys
+            print(f"[assist_report] non-submitter credit: {n} attributed, "
+                  f"{len(res.get('unmatched', []))} unmatched, "
+                  f"{len(res.get('untracked', []))} untracked", file=sys.stderr)
+        return res
+    except Exception as e:  # pragma: no cover - defensive; the report must still send
+        import sys
+        print(f"[assist_report] non-submitter credit skipped: {e!r}", file=sys.stderr)
+        return None
 
 
 @st.cache_data(ttl=1800, show_spinner="Pulling submitted activity for schedules…")
@@ -622,7 +669,8 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
     weekly_start = last_week_monday - dt.timedelta(days=7 * (WEEKLY_WEEKS - 1))
     daily_start = (today - dt.timedelta(days=1)) - dt.timedelta(days=DAILY_DAYS - 1)
     pull_start = min(weekly_start, daily_start)
-    counts = build_counts(pull_start.isoformat(), (today + dt.timedelta(days=1)).isoformat())
+    counts = copy.deepcopy(build_counts(pull_start.isoformat(), (today + dt.timedelta(days=1)).isoformat()))
+    _merge_nonsubmitter(counts, pull_start, today)
     wk_rows, _ = _rows(counts, today)
 
     # Reviews ("Sonographer Review & Outreach", $0) by sonographer by week — same WOs as
@@ -773,7 +821,8 @@ def build_monthly_email(today: dt.date | None = None) -> tuple[str, str, str]:
 
     pull_start = mondays[0]
     pull_end = mondays[-1] + dt.timedelta(days=7)
-    counts = build_counts(pull_start.isoformat(), pull_end.isoformat())
+    counts = copy.deepcopy(build_counts(pull_start.isoformat(), pull_end.isoformat()))
+    _merge_nonsubmitter(counts, pull_start, today)
     weeks = [(mo, counts["weekly"].get(mo.isoformat(), {})) for mo in mondays]
 
     this_monday = today - dt.timedelta(days=today.weekday())
