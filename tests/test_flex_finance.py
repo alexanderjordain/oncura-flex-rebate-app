@@ -118,6 +118,23 @@ def test_fpleasing_ref_no_falls_back_to_seq_when_invoice_missing():
     assert flex_finance.make_ref_no("FPLeasing", "scan", invoice_number=None, seq=3) == "FPL-3"
 
 
+def test_fpleasing_guess_columns_prefers_due_dealer_over_gross_amount():
+    # Highland Capital is processed via the FP Leasing selection. Its remittance has
+    # a GROSS "Amount" column and a NET "Due Dealer" column (after the service fee).
+    # The net column must win, or the receive-payment is ~$15 high and won't match QBO.
+    g = flex_finance.guess_columns("FPLeasing", ["Customer Name", "Amount", "Due Dealer", "Invoice #"])
+    assert g["amount"] == "Due Dealer"
+    assert g["customer"] == "Customer Name"
+    assert g["id"] == "Invoice #"
+
+
+def test_fpleasing_guess_columns_still_prefers_due_to_oncura():
+    # The original FP Leasing / Loan & Leasing Services format (net = "Due to Oncura")
+    # keeps working and still beats the gross "Amount".
+    g = flex_finance.guess_columns("FPLeasing", ["Customer Name", "Amount", "Due to Oncura", "Invoice #"])
+    assert g["amount"] == "Due to Oncura"
+
+
 def test_multi_remittance_companies():
     # GreatAmerica sends multiple remittances per month (month-overlap is
     # expected, not a re-upload signal). The single-remittance partners must NOT

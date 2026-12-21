@@ -90,11 +90,15 @@ def guess_columns(company: str, cols) -> dict:
 
     customer = pick(["customer_name", "customer name", "customer"])
     if company == "FPLeasing":
-        # FP Leasing remittances have AMOUNT (gross, before $5 service fee) and
-        # DUE TO ONCURA (net wire amount). DUE TO ONCURA matches the QBO bank
-        # feed and is the right value to invoice + receive payment against.
-        # Match it ahead of the generic "amount" so we don't pick up the gross.
-        amount = pick(["due to oncura", "due_to_oncura", "amount paid", "amount"])
+        # FP Leasing / Highland Capital remittances carry a GROSS "Amount" column
+        # plus a NET-to-Oncura column (after the finance co's service fee). The net
+        # column is what matches the QBO bank feed, so invoice + receive payment
+        # against it, never the gross (which runs ~$15 high on the fee and leaves an
+        # unmatched $15 in QBO). The net column is named by partner: "Due to Oncura"
+        # (FP Leasing / Loan & Leasing Services) and "Due Dealer" (Highland Capital).
+        # Match both ahead of the generic "amount" so the gross never wins.
+        amount = pick(["due to oncura", "due_to_oncura", "due dealer", "due_dealer",
+                       "amount paid", "amount"])
         # INVOICE # is FP Leasing's own reference (e.g., EQ42901) — unique per
         # row, used to build the SaasAnt Ref No 'FPL-{invoice_number}'.
         ident = pick(["invoice #", "invoice"])
