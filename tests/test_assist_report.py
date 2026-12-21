@@ -8,11 +8,11 @@ from core import accounting_handoff as ah
 def test_recipients_shape():
     to = ar.recipients("to")
     cc = ar.recipients("cc")
-    assert len(to) == 11 and len(cc) == 3
+    assert len(to) == 12 and len(cc) == 3
     assert to[0] == "Melissa Colpitts <mcolpitts@oncurapartners.com>"
     assert cc[0] == "Marty McCutchen <marty@oncurapartners.com>"
     assert all(r.count("<") == 1 and r.endswith(">") for r in to + cc)
-    assert len(ar.SONOGRAPHERS) == 9
+    assert len(ar.SONOGRAPHERS) == 10
     # Elyce Thomas is a tracked column and now also on the To list (added per request).
     assert "Elyce Thomas" in ar.SONOGRAPHERS
     assert any("Elyce Thomas <ethomas@oncurapartners.com>" == r for r in to)
@@ -79,8 +79,9 @@ def test_prorated_goals_match_hours():
     assert sch["Megan DuCasse"]["weekly_goal"] == 25 and not sch["Megan DuCasse"]["full_time"]
     assert sch["Luis Romero"]["weekly_goal"] == 50 and sch["Luis Romero"]["full_time"]
     assert sch["Denice Rodriguez"]["weekly_goal"] == 50 and sch["Denice Rodriguez"]["full_time"]
-    # 6 full-time x 50 + (38 + 38 + 25) part-time = 401
-    assert sum(sch[s]["weekly_goal"] for s in ar.SONOGRAPHERS) == 401
+    assert sch["Taylor Anderson"]["weekly_goal"] == 38 and not sch["Taylor Anderson"]["full_time"]
+    # 6 full-time x 50 + (38 + 38 + 38 + 25) part-time = 439
+    assert sum(sch[s]["weekly_goal"] for s in ar.SONOGRAPHERS) == 439
     assert sum(1 for s in ar.SONOGRAPHERS if sch[s]["full_time"]) == 6
 
 
@@ -91,9 +92,9 @@ def test_goal_perf_table_group_total_and_pct():
     html = ar._goal_perf_html(sch, wc, "10/6/2026")
     assert "Weekly Goal Performance" in html
     assert "Group Total" in html and "% of Goal" in html
-    assert "40-hour schedule (6)" in html and "Modified schedule (3)" in html
+    assert "40-hour schedule (6)" in html and "Modified schedule (4)" in html
     assert "Reviews" in html        # gray-ish supplementary column (not in the %)
-    assert "93%" in html           # 373 / 401
+    assert "85%" in html           # 373 / 439
 
 
 def test_goal_perf_no_red_text():
@@ -110,10 +111,10 @@ def test_goal_perf_overflow_hits_group_total_without_a_goal():
     wc["Sandra Paris"] = 20        # overflow, no goal
     html = ar._goal_perf_html(sch, wc, "10/6/2026")
     assert "Sandra Paris (overflow)" in html
-    # group goal 401 (6x50 + 38 + 38 + 25); actual 373 + 20 overflow = 393 -> 98%
-    assert "98%" in html
-    # the group goal still reads 401 (overflow did not add to the goal)
-    assert ">401<" in html
+    # group goal 439 (6x50 + 3x38 + 25); actual 373 + 20 overflow = 393 -> 90%
+    assert "90%" in html
+    # the group goal still reads 439 (overflow did not add to the goal)
+    assert ">439<" in html
 
 
 def test_regular_cells_transparent_only_goal_and_header_filled():
@@ -155,8 +156,8 @@ def test_comp_summary_counts_and_group_goal():
     html = ar._comp_summary_html(sch, weeks, "September 2026")
     assert "Monthly Comp Summary" in html and "September 2026" in html
     assert "Hit Goal" in html
-    # group goal 401 (6x50 + 2x38 + 25); met in weeks 1 and 2 only (440, 446, 365)
-    assert "Company goal (401/wk) met in 2 of 3 weeks" in html
+    # group goal 439 (6x50 + 3x38 + 25); met in weeks 1 and 2 only (440, 446, 365; Taylor 0)
+    assert "Company goal (439/wk) met in 2 of 3 weeks" in html
 
 
 def test_eml_supports_cc_and_html_body():

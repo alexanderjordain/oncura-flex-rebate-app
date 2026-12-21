@@ -28,11 +28,12 @@ except Exception:  # pragma: no cover - tzdata missing
     _ET = None
 
 # ── Report configuration ──────────────────────────────────────────────────────
-# The 9 tracked sonographers, in report-column order.
+# The 10 tracked sonographers, in report-column order.
 SONOGRAPHERS = [
     "Becky Tiner", "Denice Rodriguez", "Elyce Thomas",
     "Francisco Zuniga", "Katie Heuer", "Lanis Davis",
     "Luis Romero", "Lyannette Curiel", "Megan DuCasse",
+    "Taylor Anderson",
 ]
 _SSET = {s.lower(): s for s in SONOGRAPHERS}
 
@@ -55,6 +56,7 @@ TO_RECIPIENTS = [
     ("Luis Romero", "lromero@oncurapartners.com"),
     ("Lyannette Curiel", "lyannette@oncurapartners.com"),
     ("Megan DuCasse", "mducasse@oncurapartners.com"),
+    ("Taylor Anderson", "tanderson@oncurapartners.com"),
 ]
 CC_RECIPIENTS = [
     ("Marty McCutchen", "marty@oncurapartners.com"),
@@ -91,12 +93,14 @@ WORKDAY_FRAC = 0.35
 FT_WEEKLY_HOURS = 35      # >= this (span x days) => full-time
 # Known/confirmed schedules override the inference (HR truth beats data). Hours below
 # are team-confirmed (2026-10-08): Luis 4x10 FT; Becky and Katie 30 hrs/week; Megan 20
-# hrs/week. Everyone else infers to 5x8. Days are Mon-Fri unless noted.
+# hrs/week. Taylor Anderson 30 hrs/week (confirmed 2026-12-21; days assumed Mon-Fri).
+# Everyone else infers to 5x8. Days are Mon-Fri unless noted.
 CONFIRMED_SCHEDULES = {
     "Luis Romero": {"type": "FT", "days": [0, 1, 2, 3], "shift": "4x10", "weekly_hours": 40},
     "Becky Tiner": {"type": "PT", "days": [0, 1, 2, 3, 4], "shift": "5x6", "weekly_hours": 30},
     "Katie Heuer": {"type": "PT", "days": [0, 1, 2, 3, 4], "shift": "5x6", "weekly_hours": 30},
     "Megan DuCasse": {"type": "PT", "days": [0, 1, 2, 3, 4], "shift": "5x4", "weekly_hours": 20},
+    "Taylor Anderson": {"type": "PT", "days": [0, 1, 2, 3, 4], "shift": "5x6", "weekly_hours": 30},
 }
 
 # Company-observed holidays: the office is closed, so a zero-activity day here is NOT
