@@ -8,7 +8,7 @@ from core import wol_training_email as wol
 def test_recipients_hardcoded_defaults():
     to = wol.recipients("to")
     cc = wol.recipients("cc")
-    assert len(to) == 7 and len(cc) == 1
+    assert len(to) == 6 and len(cc) == 1   # Rosie Haro removed 2026-12-20
     assert to[0] == "Carla Erickson <carla@oncurapartners.com>"
     assert "Sandra Paris <sparis@oncurapartners.com>" in to
     assert "Stephanie Mendoza <smendoza@oncurapartners.com>" in to
