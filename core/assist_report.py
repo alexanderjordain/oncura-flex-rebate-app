@@ -230,6 +230,15 @@ def nonsubmitter_enabled() -> bool:
         "", "0", "false", "no", "off")
 
 
+def nonsubmitter_note_enabled() -> bool:
+    """Whether to show the one-line 'includes unsubmitted assists' disclosure in the email.
+    Deliberately SEPARATE from the credit (nonsubmitter_enabled): the recurring automated
+    sends apply the credit but do NOT show the note. Set ASSIST_NONSUBMITTER_NOTE only for a
+    one-off announcement send."""
+    return os.environ.get("ASSIST_NONSUBMITTER_NOTE", "").strip().lower() not in (
+        "", "0", "false", "no", "off")
+
+
 def _merge_nonsubmitter(counts: dict, pull_start: dt.date, today: dt.date) -> dict | None:
     """Fold bill-verified non-submitter assists into `counts` (mutated in place; pass a copy,
     not the cached build_counts object). Returns the diagnostics dict
@@ -704,7 +713,7 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
         "Note: these counts now include unsubmitted assists (assists performed at clinics "
         "that no longer submit consults), verified against OPD billing and credited to the "
         "sonographer who performed them."
-    ) if nonsubmitter_enabled() else ""
+    ) if nonsubmitter_note_enabled() else ""
     nonsub_note_html = f"<p style='color:#c00000'>{nonsub_note}</p>" if nonsub_note else ""
     nonsub_note_plain = f"\n\n{nonsub_note}" if nonsub_note else ""
 
