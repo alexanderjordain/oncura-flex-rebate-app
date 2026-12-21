@@ -698,10 +698,21 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
     tot_act = sum(week_counts.get(s, 0) for s in SONOGRAPHERS)
     tot_pct = round(tot_act / tot_goal * 100) if tot_goal else 0
 
+    # Disclosure line, shown only when the non-submitter credit is actually applied so the
+    # note never appears without the numbers behind it (e.g. the Streamlit button, no flag).
+    nonsub_note = (
+        "Note: these counts now include unsubmitted assists (assists performed at clinics "
+        "that no longer submit consults), verified against OPD billing and credited to the "
+        "sonographer who performed them."
+    ) if nonsubmitter_enabled() else ""
+    nonsub_note_html = f"<p style='color:#55606b'>{nonsub_note}</p>" if nonsub_note else ""
+    nonsub_note_plain = f"\n\n{nonsub_note}" if nonsub_note else ""
+
     html = (
         "<div style='font-family:Calibri,Arial,sans-serif;font-size:14px;color:#1f2733'>"
         "<p>Hello all,</p>"
         "<p>Please see the following assisting sonographer activity reports.</p>"
+        f"{nonsub_note_html}"
         f"{_notes_html(pto, _mdY(last_week_monday), wk_holidays)}"
         f"{_goal_perf_html(scheds, week_counts, _mdY(last_week_monday), rev_weekly.get(last_week_monday.isoformat(), {}))}<br>"
         f"{_table_html('Weekly (Goal: 50/week at full-time, prorated by hours)', wk_rows, scheds)}"
@@ -711,7 +722,8 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
     plain = (
         "Hello all,\n\n"
         "Please see the following assisting sonographer activity reports "
-        "(formatted tables in the HTML version of this email).\n\n"
+        "(formatted tables in the HTML version of this email)."
+        f"{nonsub_note_plain}\n\n"
         f"Week of {_mdY(last_week_monday)}: group goal {fmt_goal(tot_goal)}, "
         f"actual {tot_act}, {tot_pct}% of goal.\n"
         f"Reviews logged (Sonographer Review & Outreach): {rev_last_week}."
