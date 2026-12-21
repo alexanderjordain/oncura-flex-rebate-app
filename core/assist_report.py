@@ -705,7 +705,7 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
         "that no longer submit consults), verified against OPD billing and credited to the "
         "sonographer who performed them."
     ) if nonsubmitter_enabled() else ""
-    nonsub_note_html = f"<p style='color:#55606b'>{nonsub_note}</p>" if nonsub_note else ""
+    nonsub_note_html = f"<p style='color:#c00000'>{nonsub_note}</p>" if nonsub_note else ""
     nonsub_note_plain = f"\n\n{nonsub_note}" if nonsub_note else ""
 
     html = (
