@@ -672,9 +672,9 @@ def _notes_html(pto: dict, week_label: str, holidays: list | None = None) -> str
 def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
     """Pull the data and render the email. Returns (subject, plain_body, html_body).
 
-    COUNT tables stay on FinalizedDate. Schedules (FT/PT, work days, shift) and the
-    PTO/attendance notes are derived from SubmittedDate, which tracks when the
-    sonographer actually scanned rather than the finalized-date lag."""
+    COUNT tables stay on FinalizedDate. Schedules (FT/PT, work days, shift) are
+    derived from SubmittedDate, which tracks when the sonographer actually scanned
+    rather than the finalized-date lag."""
     if today is None:
         today = eastern_today()
     this_monday = today - dt.timedelta(days=today.weekday())
@@ -697,13 +697,10 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
     rev_rows = _rev_full[_first:]
     rev_last_week = sum(rev_weekly.get(last_week_monday.isoformat(), {}).values())
 
-    # Schedules + PTO from submitted activity (last SCHEDULE_WEEKS complete weeks).
+    # Schedules from submitted activity (last SCHEDULE_WEEKS complete weeks).
     sched_start = this_monday - dt.timedelta(weeks=SCHEDULE_WEEKS)
     sub = build_submitted(sched_start.isoformat(), this_monday.isoformat())
     scheds = infer_schedules(sub)
-    pto = week_pto(scheds, sub, last_week_monday)
-    wk_holidays = [last_week_monday + dt.timedelta(days=i) for i in range(7)
-                   if _is_holiday(last_week_monday + dt.timedelta(days=i))]
 
     # Last complete week's counts -> goal-performance table (goal vs actual, % of goal).
     week_counts = counts["weekly"].get(last_week_monday.isoformat(), {})
@@ -726,7 +723,6 @@ def build_email(today: dt.date | None = None) -> tuple[str, str, str]:
         "<p>Hello all,</p>"
         "<p>Please see the following assisting sonographer activity reports.</p>"
         f"{nonsub_note_html}"
-        f"{_notes_html(pto, _mdY(last_week_monday), wk_holidays)}"
         f"{_goal_perf_html(scheds, week_counts, _mdY(last_week_monday), rev_weekly.get(last_week_monday.isoformat(), {}))}<br>"
         f"{_table_html('Weekly (Goal: 50/week at full-time, prorated by hours)', wk_rows, scheds)}"
         f"<br>{_reviews_html(rev_rows)}"
